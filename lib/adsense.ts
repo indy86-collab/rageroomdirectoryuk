@@ -87,15 +87,17 @@ const EXCLUDED_PREFIXES = [
   "/for-publishers",
 ]
 
+const CITY_AD_PILOT_PATHS = new Set(["/city/london", "/city/manchester"])
+
 /**
- * Manual ads load only on long editorial URLs. Directory, booking, checkout,
- * game and legal pages do not mount a unit or the AdSense script. Turn Auto
- * ads off in the AdSense UI; a later client navigation cannot unload a script
- * that already ran on an article.
+ * Manual ads are limited to editorial URLs and the two city pilot pages.
+ * Keep the pilot URLs excluded from Auto ads in the AdSense dashboard so the
+ * fixed placement is the only ad on each pilot page.
  */
 export function isAdEligiblePath(pathname: string): boolean {
   if (!pathname) return false
   const path = pathname.split("?")[0].replace(/\/+$/, "") || "/"
+  if (CITY_AD_PILOT_PATHS.has(path)) return true
   if (EXCLUDED_EXACT.has(path)) return false
   if (EXCLUDED_PREFIXES.some((prefix) => path === prefix.replace(/\/+$/, "") || path.startsWith(prefix))) {
     return false

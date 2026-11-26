@@ -32,12 +32,18 @@ describe("isAdEligiblePath", () => {
     expect(isAdEligiblePath("/blog/some-post")).toBe(true)
   })
 
+  it("allows the two city pilot pages without enrolling other city routes", () => {
+    expect(isAdEligiblePath("/city/london")).toBe(true)
+    expect(isAdEligiblePath("/city/manchester/?source=guide")).toBe(true)
+    expect(isAdEligiblePath("/city/london/venues")).toBe(false)
+    expect(isAdEligiblePath("/city/bristol")).toBe(false)
+  })
+
   it("blocks directory, conversion, game and legal URLs", () => {
     expect(isAdEligiblePath("/")).toBe(false)
     expect(isAdEligiblePath("/guides")).toBe(false)
     expect(isAdEligiblePath("/blog")).toBe(false)
     expect(isAdEligiblePath("/listing/rage-out-maidstone-maidstone")).toBe(false)
-    expect(isAdEligiblePath("/city/london")).toBe(false)
     expect(isAdEligiblePath("/near-me")).toBe(false)
     expect(isAdEligiblePath("/activities/rage-rooms")).toBe(false)
     expect(isAdEligiblePath("/activities/rage-rooms/london")).toBe(false)

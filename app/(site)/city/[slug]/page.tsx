@@ -3,6 +3,9 @@ import { Metadata } from "next"
 import { slugToCity, cityToSlug } from "@/lib/location"
 import { getCityContent, getGenericCityContent } from "@/lib/city-content"
 import CityPriceComparison from "@/components/CityPriceComparison"
+import InArticleAd from "@/components/InArticleAd"
+import { isAdEligiblePath } from "@/lib/adsense"
+import { DISPLAY_AD_PROVIDER } from "@/lib/display-ads"
 import ListingsGrid from "@/components/ListingsGrid"
 import Breadcrumbs from "@/components/Breadcrumbs"
 import FAQ from "@/components/FAQ"
@@ -381,6 +384,10 @@ export default async function CityPage({ params }: CityPageProps) {
                 </p>
               </div>
             </div>
+
+            {hasRageRoom && DISPLAY_AD_PROVIDER === "adsense" && isAdEligiblePath(`/city/${params.slug}`) && (
+              <InArticleAd />
+            )}
 
             <div className="mt-8 mb-6 space-y-4">
               {hasRageRoom && <ListingLeadCapture
