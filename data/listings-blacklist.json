@@ -281,5 +281,45 @@
     "city": "Leeds",
     "reason": "Whistle Punks UK Ltd entered creditors' voluntary liquidation in March 2025 after all four sites ceased trading. Do not re-add.",
     "blacklistedAt": "2026-08-31"
+  },
+  {
+    "slug": "timberjacks-shrewsbury",
+    "id": "24f0dae6-3b7a-459f-b6c6-c77b2485a6ed",
+    "name": "TimberJacks Shrewsbury",
+    "postcode": "SY1 3FE",
+    "city": "Shrewsbury",
+    "reason": "Former operator TimberJacks Clubs Ltd is in compulsory liquidation. The former operator domain serves unrelated content and current branch operation could not be established.",
+    "sourceUrl": "https://find-and-update.company-information.service.gov.uk/company/11806098/insolvency",
+    "blacklistedAt": "2026-11-27"
+  },
+  {
+    "slug": "timberjacks-kidderminster",
+    "id": "952ce37c-3776-405d-85e8-01a87abfb090",
+    "name": "TimberJacks Kidderminster",
+    "postcode": "DY10 1RD",
+    "city": "Kidderminster",
+    "reason": "Former operator TimberJacks Clubs Ltd is in compulsory liquidation. The former operator domain serves unrelated content and current branch operation could not be established.",
+    "sourceUrl": "https://find-and-update.company-information.service.gov.uk/company/11806098/insolvency",
+    "blacklistedAt": "2026-11-27"
+  },
+  {
+    "slug": "timberjacks-leeds",
+    "id": "10c7e7c4-d7f6-406a-8c1d-793c83c6a2ca",
+    "name": "TimberJacks Leeds",
+    "postcode": "LS4 2PU",
+    "city": "Leeds",
+    "reason": "Former operator TimberJacks Clubs Ltd is in compulsory liquidation. The former operator domain serves unrelated content and current branch operation could not be established.",
+    "sourceUrl": "https://find-and-update.company-information.service.gov.uk/company/11806098/insolvency",
+    "blacklistedAt": "2026-11-27"
+  },
+  {
+    "slug": "timberjacks-liverpool",
+    "id": "563f045c-e8b2-4fb6-93fc-dcb55cea9280",
+    "name": "TimberJacks Liverpool",
+    "postcode": "L9 7BD",
+    "city": "Liverpool",
+    "reason": "Former operator TimberJacks Clubs Ltd is in compulsory liquidation. The former operator domain serves unrelated content and current branch operation could not be established.",
+    "sourceUrl": "https://find-and-update.company-information.service.gov.uk/company/11806098/insolvency",
+    "blacklistedAt": "2026-11-27"
   }
 ]

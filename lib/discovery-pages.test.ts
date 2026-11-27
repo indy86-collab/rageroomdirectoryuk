@@ -60,14 +60,14 @@ describe("discovery inventory", () => {
     )
     expect(matches.length).toBe(14)
 
-    expect(listings.filter((listing) => listing.activities.includes("axe-throwing"))).toHaveLength(63)
+    expect(listings.filter((listing) => listing.activities.includes("axe-throwing"))).toHaveLength(65)
   })
 
   it("exposes the expanded paint inventory and its strict smash-and-paint subset", () => {
     const paint = listings.filter((listing) => listing.activities.includes("paint-splatter"))
     const rageAndPaint = paint.filter((listing) => listing.activities.includes("rage-room"))
 
-    expect(paint).toHaveLength(45)
+    expect(paint).toHaveLength(47)
     expect(rageAndPaint).toHaveLength(18)
     expect(getActivityCombinationHref("paint-splatter", "rage-room")).toBe(
       "/activities/paint-splatter?activities=rage-room#venues"

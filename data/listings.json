@@ -24,7 +24,7 @@
       "Friday: 12:00-21:00",
       "Saturday-Sunday: 10:00-17:00"
     ],
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       30
     ],
@@ -36,19 +36,19 @@
     "media": [
       {
         "type": "image",
-        "url": "/images/act-your-rage-therapies-par.jpg",
-        "alt": "Act Your Rage Therapies venue profile card for Par, Cornwall",
-        "caption": "Venue-specific profile card used because the official booking page publishes no logo or venue photography.",
-        "width": 1200,
-        "height": 675,
-        "credit": "Rage Room Directory; venue details and colours from the official booking profile",
-        "sourceUrl": "https://actyourragetherapies.simplybook.it/v2/",
+        "url": "/images/venues/act-your-rage-therapies-par-official.webp",
+        "alt": "Act Your Rage Therapies logo",
+        "caption": "Logo published by the operator.",
+        "width": 481,
+        "height": 600,
+        "credit": "Act Your Rage Therapies",
+        "sourceUrl": "https://actyourragetherapies.simplybook.it/uploads/actyourragetherapies/image_files/preview/5d9f7654a2c39f6b8804d6800f57a66a.jpg",
         "authorised": false
       }
     ],
     "packages": null,
     "sourceUrl": "https://booking.page/en/company/page/actyourragetherapies",
-    "image": "/images/act-your-rage-therapies-par.jpg",
+    "image": "/images/venues/act-your-rage-therapies-par-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "act-your-rage-therapies-par",
@@ -72,7 +72,8 @@
     "minimumAgeNote": null,
     "sessionDurationType": "published-session",
     "sessionDurationNote": null,
-    "groupSizeNote": null
+    "groupSizeNote": null,
+    "streetAddress": "Unit 8, Par Moor"
   },
   {
     "id": "d0056264-14dd-4ad8-87e5-742c3038070c",
@@ -92,7 +93,7 @@
     "priceNote": null,
     "ageMin": 10,
     "openingHours": null,
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       30
     ],
@@ -120,7 +121,7 @@
     "packages": null,
     "sourceUrl": "https://all-the-rage.co.uk/",
     "image": "/images/all-the-rage-birmingham.jpg",
-    "verified": false,
+    "verified": true,
     "googlePlaceId": null,
     "slug": "all-the-rage-birmingham",
     "createdAt": "2026-08-17T20:45:00.000Z",
@@ -147,12 +148,13 @@
     "minimumAgeNote": "Minimum age 10; under-18s must be accompanied by an adult.",
     "sessionDurationType": "total-booking",
     "sessionDurationNote": "30 minutes total: 10-minute briefing/PPE, 15-minute smash and 5-minute decompression.",
-    "groupSizeNote": null
+    "groupSizeNote": null,
+    "streetAddress": "5 The Mill Walk, Northfield"
   },
   {
     "id": "b0f08b87-4af8-43eb-9f46-765bb129419c",
     "name": "All The Rage Scarborough",
-    "description": "Scarborough rage-room and paint-splatter venue on Manor Road. Two private rage rooms offer solo, duo and trio packages with current online booking.",
+    "description": "Scarborough venue on Manor Road that advertises rage-room and paint-splatter experiences. The operator’s booking page currently lists no available services.",
     "city": "Scarborough",
     "region": "North Yorkshire",
     "postcode": "YO12 7BE",
@@ -163,8 +165,8 @@
     "website": "https://alltheragescarborough.simplybook.it/v2/",
     "bookingUrl": "https://alltheragescarborough.simplybook.it/v2/",
     "phone": null,
-    "price": 35,
-    "priceNote": "From £35 for a solo room; duo £50 and trio £60.",
+    "price": null,
+    "priceNote": null,
     "ageMin": null,
     "openingHours": [
       "Wednesday-Friday: 17:00-20:20",
@@ -194,7 +196,7 @@
     "packages": null,
     "sourceUrl": "https://booking.page/en/company/page/alltheragescarborough",
     "image": "/images/all-the-rage-scarborough.jpg",
-    "verified": true,
+    "verified": false,
     "googlePlaceId": null,
     "slug": "all-the-rage-scarborough",
     "createdAt": "2026-08-17T20:45:00.000Z",
@@ -213,8 +215,8 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-room",
+    "priceCurrency": null,
+    "priceUnit": null,
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
@@ -231,16 +233,16 @@
       "lat": 53.280088,
       "lng": -2.8785678
     },
-    "website": "http://www.angerissuesragerooms.com/",
+    "website": "https://www.angerissuesragerooms.com/",
     "phone": "+44 7359 660808",
     "price": 35,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJm1TH_ZbfekgRxY8gYN91ruc/image-1764201106200-c8e629f0.jpg",
+    "image": "/images/venues/anger-issues-rage-rooms-ltd-ellesmere-port-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJm1TH_ZbfekgRxY8gYN91ruc",
     "slug": "anger-issues-rage-rooms-ltd-ellesmere-port",
     "createdAt": "2025-11-27T21:28:46.144Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "http://www.angerissuesragerooms.com/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://www.angerissuesragerooms.com/",
     "features": [
       "corporate-groups",
       "birthday-parties"
@@ -262,7 +264,7 @@
     "reviewCount": null,
     "priceCurrency": "GBP",
     "priceUnit": "per-room",
-    "minimumAgeNote": "Minimum age 10; under-18s must be accompanied by an adult.",
+    "minimumAgeNote": "Under-18s must be accompanied by an adult.",
     "sessionDurationType": "activity-time",
     "sessionDurationNote": "30 minutes in the rage room, plus 15 minutes for preparation and briefing.",
     "groupSizeNote": null,
@@ -274,7 +276,20 @@
     ],
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/anger-issues-rage-rooms-ltd-ellesmere-port-official.webp",
+        "alt": "The Anger Issues rage room in Ellesmere Port",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Anger Issues Rage Rooms Ltd",
+        "sourceUrl": "https://images.squarespace-cdn.com/content/v1/6755a8f76725e6483373eaca/f2feb4b0-6136-44cf-8776-e69da83f9530/IMG-20250714-WA0009.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "1d35e4d5-4f6a-4c10-b6b3-5c1cd4ef24c3",
@@ -290,7 +305,7 @@
     "website": "https://www.angrysmash.com/",
     "phone": "+44 7555 114479",
     "price": 45,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJqUa12rjZ2EcRkS_r2k9xs78/image-1764201100630-511d7706.jpg",
+    "image": "/images/venues/angry-smash-ltd-southend-on-sea-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJqUa12rjZ2EcRkS_r2k9xs78",
     "slug": "angry-smash-ltd-southend-on-sea",
@@ -336,29 +351,42 @@
     ],
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/angry-smash-ltd-southend-on-sea-official.webp",
+        "alt": "Venue photograph published by Angry Smash",
+        "caption": "Cover image published by the operator.",
+        "width": 800,
+        "height": 523,
+        "credit": "Angry Smash Ltd",
+        "sourceUrl": "https://primary.jwwb.nl/public/x/k/j/temp-fpybrchotnwmrvnnbdzf/20250408_165005-high.jpg?enable-io=true&enable=upscale&crop=1.5289%3A1%2Coffset-y53&width=800",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "c5f3e0a4-1f6d-4c9b-d834-0a7f5e1c3b26",
     "name": "Arcadia Rage Room",
-    "description": "Darlington's rage room experience with two themed smash rooms at High Row. Fully supervised sessions for ages 10+. Part of the Arcadia gaming and entertainment centre — release stress with hammers, mallets, and breakables.",
+    "description": "Darlington entertainment centre with a rage room for ages 10+, a paint splatter room and an immersive VR arena.",
     "city": "Darlington",
     "region": "County Durham",
-    "postcode": "DL3 7QE",
+    "postcode": "DL3 7LX",
     "location": {
-      "lat": 54.524238,
-      "lng": -1.55636
+      "lat": 54.524494,
+      "lng": -1.557362
     },
     "website": "https://arcadiadarlington.co.uk/",
     "phone": null,
-    "price": null,
-    "image": "/images/arcadia-rage-room-darlington.jpg",
+    "price": 25,
+    "image": "/images/venues/arcadia-rage-room-darlington-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJMwpLbVGbfkgRtnFNTrpfM6g",
     "slug": "arcadia-rage-room-darlington",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-08-20",
-    "sourceUrl": "https://arcadiadarlington.co.uk/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://arcadiadarlington.co.uk/pricing/",
     "ageMin": 10,
     "activities": [
       "rage-room",
@@ -374,19 +402,35 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "minimumAgeNote": "The published rage-room minimum age is 10.",
-    "sessionDurationType": null,
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
-    "sessionLengths": null,
+    "priceNote": "Arcadia lists a 20-minute rage room session at £25 per person.",
+    "bookingUrl": "https://arcadiadarlington.co.uk/make-a-booking/",
+    "sessionLengths": [
+      20
+    ],
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "streetAddress": "84 Skinnergate",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/arcadia-rage-room-darlington-official.webp",
+        "alt": "Arcadia’s entrance on Skinnergate",
+        "caption": "Cover image published by the operator.",
+        "width": 1024,
+        "height": 923,
+        "credit": "Arcadia Rage Room",
+        "sourceUrl": "https://arcadiadarlington.co.uk/wp-content/uploads/2026/09/20260917_144352-1024x923.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "fb842fd9-c195-48a5-ae21-56bcc6e90bb6",
@@ -402,7 +446,7 @@
     "website": "https://www.axedandenraged.co.uk/",
     "phone": "+44 7863 680529",
     "price": 75,
-    "image": "/images/axedandenraged.png",
+    "image": "/images/venues/axed-and-enraged-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJm9g98S5dhkgRgiWoQdoK-ZI",
     "slug": "axed-and-enraged",
@@ -437,7 +481,20 @@
     "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/axed-and-enraged-official.webp",
+        "alt": "Axed and Enraged rage room logo",
+        "caption": "Logo published by the operator.",
+        "width": 536,
+        "height": 531,
+        "credit": "Axed and Enraged",
+        "sourceUrl": "https://res.cloudinary.com/dutxd3jj4/image/upload/q_auto/v1714739216/axed/other/rage-room_kkz5lh.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a203c2d9-20ab-4ec2-a744-c022e6bd8341",
@@ -453,7 +510,7 @@
     "website": "https://downrange-axethrowing.co.uk/rage-room/",
     "phone": null,
     "price": null,
-    "image": "/images/down-range-rage-room-gosport.jpg",
+    "image": "/images/venues/down-range-rage-room-gosport-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "down-range-rage-room-gosport",
@@ -489,7 +546,21 @@
     "groupSizeMax": 4,
     "bookingUrl": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "streetAddress": "18 North Cross Street",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/down-range-rage-room-gosport-official.webp",
+        "alt": "Down Range logo",
+        "caption": "Logo published by the operator.",
+        "width": 1600,
+        "height": 1111,
+        "credit": "Down Range Rage Room",
+        "sourceUrl": "https://downrange-axethrowing.co.uk/wp-content/uploads/2026/01/cropped-Down-Range-Badge-Logo-Pink-scaled-1.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a1s2d3f4-g5h6-4j7k-8l9z-0x1c2v3b4n5m",
@@ -505,7 +576,7 @@
     "website": "https://gamevaultayrshire.com/rage-room/",
     "phone": "+44 1563 593314",
     "price": 17,
-    "image": "/images/GameVaultAyrshire.png",
+    "image": "/images/venues/game-vault-ayrshire-kilmarnock-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJ5ydolLYziEgRs7TcXKQSR98",
     "slug": "game-vault-ayrshire-kilmarnock",
@@ -552,7 +623,20 @@
     "minimumAgeNote": "Minimum age 13 with an accompanying adult; solo entry is 18+.",
     "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
-    "groupSizeNote": "Bookings support up to 10 people, but only one person enters the rage room at a time."
+    "groupSizeNote": "Bookings support up to 10 people, but only one person enters the rage room at a time.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/game-vault-ayrshire-kilmarnock-official.webp",
+        "alt": "Group in the Game Vault rage room",
+        "caption": "Cover image published by the operator.",
+        "width": 1024,
+        "height": 768,
+        "credit": "Game Vault Ayrshire",
+        "sourceUrl": "https://gamevaultayrshire.com/wp-content/uploads/2025/08/RR1-1024x768.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "3402ac80-5163-467f-ad88-bc16ec1a8955",
@@ -568,7 +652,7 @@
     "website": "https://www.gorageuk.com/",
     "phone": "+44 7521 482101",
     "price": null,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJ1Szj-wS7cEgRjij1NCeNXIY/image-1764201091929-d81e2889.jpg",
+    "image": "/images/venues/go-rage-birmingham-rage-room-birmingham-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJ1Szj-wS7cEgRjij1NCeNXIY",
     "slug": "go-rage-birmingham-rage-room-birmingham",
@@ -602,12 +686,25 @@
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/go-rage-birmingham-rage-room-birmingham-official.webp",
+        "alt": "The Go Rage smash room",
+        "caption": "Cover image published by the operator.",
+        "width": 1200,
+        "height": 1600,
+        "credit": "Go Rage - Birmingham Rage Room",
+        "sourceUrl": "https://static.wixstatic.com/media/903074_5f4a517a44f445b7b1df186a4e76b11b~mv2.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "e7b5a2c6-3b8f-4e1d-f056-2c9b7a3e5d48",
     "name": "Hatchet Harry's",
-    "description": "Derby's leading axe throwing venue with rage room and paint room experiences. 60-minute smash sessions with printers, glassware, and breakables. Expert instructors, full PPE, and 1700+ five-star reviews.",
+    "description": "Hatchet Harry’s Derby offers indoor axe throwing and one-hour rage-room sessions with protective equipment and supplied breakables.",
     "city": "Derby",
     "region": "Derbyshire",
     "postcode": "DE1 2PR",
@@ -618,12 +715,12 @@
     "website": "https://hatchetharrys.co.uk/derby/",
     "phone": null,
     "price": 36,
-    "image": "/images/hatchet-harrys-rage-room-derby.jpg",
+    "image": "/images/venues/hatchet-harrys-rage-room-derby-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJK8E4P-nxeUgROXV2trfJVLI",
     "slug": "hatchet-harrys-rage-room-derby",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://hatchetharrys.co.uk/derby/",
     "sessionLengths": [
       60
@@ -653,12 +750,25 @@
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/hatchet-harrys-rage-room-derby-official.webp",
+        "alt": "Hatchet Harry’s rage-room activity photograph",
+        "caption": "Activity photograph shared on both Hatchet Harry’s branch pages.",
+        "width": 768,
+        "height": 768,
+        "credit": "Hatchet Harry's",
+        "sourceUrl": "https://hatchetharrys.co.uk/wp-content/uploads/2025/11/20241003_203722-768x768.webp",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "d6a4f1b5-2a7e-4d0c-e945-1b8a6f2d4c37",
     "name": "Hatchet Harry's",
-    "description": "Liverpool's top-rated axe throwing venue with a dedicated 60-minute rage room. Release pent-up energy smashing printers, glassware, and more. Protective gear provided. 8 Gibraltear Row, near Liverpool city centre.",
+    "description": "Hatchet Harry’s Liverpool offers indoor axe throwing and one-hour rage-room sessions with protective equipment and supplied breakables.",
     "city": "Liverpool",
     "region": "Merseyside",
     "postcode": "L3 7HJ",
@@ -669,12 +779,12 @@
     "website": "https://hatchetharrys.co.uk/liverpool/",
     "phone": null,
     "price": 36,
-    "image": "/images/hatchet-harrys-rage-room-liverpool.jpg",
+    "image": "/images/venues/hatchet-harrys-rage-room-liverpool-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJr8xukyohe0gREcQQFBj437Q",
     "slug": "hatchet-harrys-rage-room-liverpool",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://hatchetharrys.co.uk/liverpool/",
     "sessionLengths": [
       60
@@ -704,7 +814,21 @@
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "streetAddress": "8 Gibraltar Row",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/hatchet-harrys-rage-room-liverpool-official.webp",
+        "alt": "Hatchet Harry’s rage-room activity photograph",
+        "caption": "Activity photograph shared on both Hatchet Harry’s branch pages.",
+        "width": 768,
+        "height": 768,
+        "credit": "Hatchet Harry's",
+        "sourceUrl": "https://hatchetharrys.co.uk/wp-content/uploads/2025/11/20241003_203722-768x768.webp",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "d8d7c02d-51cb-488a-909d-359673d34c67",
@@ -719,18 +843,20 @@
     },
     "website": "https://www.gameofthrowing.co.uk/game-of-throwing-leicester",
     "phone": "+44 116 410 5013",
-    "price": null,
-    "image": "/images/houseofrage_leicester.jpeg",
+    "price": 36,
+    "image": "/images/venues/house-of-rage-rage-room-leicester-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "house-of-rage-rage-room-leicester",
     "createdAt": "2026-05-01T22:16:35.728Z",
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://www.gameofthrowing.co.uk/game-of-throwing-leicester",
-    "ageMin": null,
+    "ageMin": 10,
     "openingHours": [
-      "Monday-Friday: 12:00-22:00",
-      "Saturday-Sunday: 10:30-22:00"
+      "Monday: temporarily closed",
+      "Tuesday-Thursday: 12:00-22:00",
+      "Friday: 12:00-22:00",
+      "Saturday-Sunday: 10:00-22:00"
     ],
     "features": [
       "corporate-groups",
@@ -755,19 +881,34 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
-    "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
+    "minimumAgeNote": "Under-18s must be accompanied by an adult.",
+    "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": "https://gotleicester.resova.co.uk/",
-    "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "priceNote": "£36 per person for 25 minutes of smash time.",
+    "bookingUrl": "https://www.gameofthrowing.co.uk/book-leicester",
+    "sessionLengths": [
+      25
+    ],
+    "groupSizeMin": 1,
+    "groupSizeMax": 5,
     "packages": null,
-    "streetAddress": "21 Hotel Street"
+    "streetAddress": "21 Hotel Street",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/house-of-rage-rage-room-leicester-official.webp",
+        "alt": "Guests in protective gear at House of Rage",
+        "caption": "Cover image published by the operator.",
+        "width": 1536,
+        "height": 1536,
+        "credit": "House of Rage - Rage Room",
+        "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5f96ae852e14f81cac176e94/a030ae66-c786-4b01-846f-23b8480ac2e1/WhatsApp+Image+2025-08-28+at+18.49.17.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "v9w8x7y6-z5a4-4b3c-d2e1-f0g9h8i7j6k5",
@@ -783,7 +924,7 @@
     "website": "https://justragerooms.co.uk/",
     "phone": "+44 1462 526515",
     "price": 25,
-    "image": "/images/JustRageRoomsHenlow.png",
+    "image": "/images/venues/just-rage-rooms-henlow-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJP-LgaPDLd0gRjmMTE1UCByo",
     "slug": "just-rage-rooms-henlow",
@@ -830,6 +971,19 @@
       "corporate-groups",
       "birthday-parties",
       "hen-stag-parties"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/just-rage-rooms-henlow-official.webp",
+        "alt": "Just Rage Rooms interior",
+        "caption": "Cover image published by the operator.",
+        "width": 1024,
+        "height": 683,
+        "credit": "Just Rage Rooms",
+        "sourceUrl": "https://justragerooms.co.uk/wp-content/uploads/2024/05/DSC_2461-1024x683.jpg",
+        "authorised": false
+      }
     ]
   },
   {
@@ -846,7 +1000,7 @@
     "website": "https://playersbrighton.com/pages/theragerooms",
     "phone": "01273 044572",
     "price": null,
-    "image": "/images/players-the-rage-rooms-brighton.jpg",
+    "image": "/images/venues/players-the-rage-rooms-brighton-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJC_NQvF6FdUgRiPF2Wj-rjEQ",
     "slug": "players-the-rage-rooms-brighton",
@@ -879,8 +1033,21 @@
     "priceNote": null,
     "groupSizeMin": 1,
     "groupSizeMax": 2,
-    "bookingUrl": null,
-    "packages": null
+    "bookingUrl": "https://ecom.roller.app/playersbattlebar/booknow/en/products",
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/players-the-rage-rooms-brighton-official.webp",
+        "alt": "Players Brighton logo",
+        "caption": "Logo published by the operator.",
+        "width": 1080,
+        "height": 1080,
+        "credit": "Players – The Rage Rooms",
+        "sourceUrl": "https://playersbrighton.com/cdn/shop/files/Untitled_design_12_fdd93093-b883-4a36-9c31-0b830cc628ea.png?v=1733326224",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a9d7c4e8-5d0b-4a3f-b278-4e1d9c5a7f60",
@@ -895,13 +1062,13 @@
     },
     "website": "https://www.ragecageuk.com/",
     "phone": null,
-    "price": null,
-    "image": "/images/rage-cage-uk-croydon.jpg",
+    "price": 25,
+    "image": "/images/venues/rage-cage-uk-croydon-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJM0KW2CEHdkgRcYDwVWgngEk",
     "slug": "rage-cage-uk-croydon",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://www.ragecageuk.com/",
     "features": [],
     "activities": [
@@ -918,19 +1085,32 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
+    "priceNote": "The Solo Rage Cage is £25. Standard packages for two to four are £50 to £100, with a separate party package for up to ten.",
     "bookingUrl": "https://www.ragecageuk.com/classes",
     "ageMin": null,
     "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
-    "packages": null
+    "groupSizeMin": 1,
+    "groupSizeMax": 10,
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-cage-uk-croydon-official.webp",
+        "alt": "Rage Cage UK logo",
+        "caption": "Logo published by the operator.",
+        "width": 768,
+        "height": 768,
+        "credit": "Rage Cage UK",
+        "sourceUrl": "https://static.wixstatic.com/media/6f3c10_592cd5ddcfe14b2fad7368fadd3e344b~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a3f1c8e2-9d4b-4a7f-b612-8e5d3c9a1f04",
@@ -945,13 +1125,13 @@
     },
     "website": "https://rageitout.co.uk/",
     "phone": "01207 789069",
-    "price": null,
-    "image": "/images/rage-it-out-consett.jpg",
+    "price": 39,
+    "image": "/images/venues/rage-it-out-consett-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJbaYbRzHTfUgRoSBGOwOi6ig",
     "slug": "rage-it-out-consett",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://rageitout.co.uk/",
     "activities": [
       "rage-room",
@@ -966,20 +1146,36 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-group",
     "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
+    "priceNote": "Therapeutic Rage starts at £39 for one participant, with additional participants charged separately.",
+    "bookingUrl": "https://rageitout.co.uk/booking/",
     "ageMin": null,
-    "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "sessionLengths": [
+      15,
+      30
+    ],
+    "groupSizeMin": 1,
+    "groupSizeMax": 5,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-it-out-consett-official.webp",
+        "alt": "Operator photograph inside the Rage It Out venue",
+        "caption": "Cover image published by the operator.",
+        "width": 768,
+        "height": 1024,
+        "credit": "Rage It Out",
+        "sourceUrl": "https://rageitout.co.uk/wp-content/uploads/2026/02/Bob-uniform-768x1024.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "cf7c8d69-4b25-41fd-bd95-3c2b0ad32690",
@@ -992,16 +1188,16 @@
       "lat": 51.2733024,
       "lng": 0.5221992
     },
-    "website": "http://rageout.co.uk/",
+    "website": "https://www.rageout.co.uk/",
     "phone": "+44 1622 925107",
     "price": 40,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJed-gzPYz30cRp21dAOqbSSU/image-1764201100621-911fefe1.jpg",
+    "image": "/images/venues/rage-out-maidstone-maidstone-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJed-gzPYz30cRp21dAOqbSSU",
     "slug": "rage-out-maidstone-maidstone",
     "createdAt": "2025-11-27T21:28:46.473Z",
     "lastVerified": "2026-08-19",
-    "sourceUrl": "http://rageout.co.uk/",
+    "sourceUrl": "https://www.rageout.co.uk/",
     "features": [
       "byo-smashables",
       "corporate-groups",
@@ -1042,7 +1238,20 @@
     "sessionLengths": null,
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-out-maidstone-maidstone-official.webp",
+        "alt": "Customers in the Rage Out smash room",
+        "caption": "Cover image published by the operator.",
+        "width": 800,
+        "height": 533,
+        "credit": "Rage Out Maidstone",
+        "sourceUrl": "https://www.rageout.co.uk/images/cards/rage-rooms.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "02de72e2-0ff6-45cd-a7a0-15a71cc3e6b0",
@@ -1058,7 +1267,7 @@
     "website": "https://www.rageremedies.co.uk/",
     "phone": null,
     "price": 30,
-    "image": "/images/rage-remedies-romford.jpg",
+    "image": "/images/venues/rage-remedies-romford-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "rage-remedies-romford",
@@ -1102,29 +1311,42 @@
     "features": [
       "corporate-groups",
       "couples"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-remedies-romford-official.webp",
+        "alt": "Guests in protective gear at Rage Remedies",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Rage Remedies",
+        "sourceUrl": "https://static.wixstatic.com/media/08aa8b_34c8ca85af5f4255bfe93b884a8aa3c6~mv2.jpeg",
+        "authorised": false
+      }
     ]
   },
   {
     "id": "258cf31a-ba0d-4769-bc70-aa17bed67157",
     "name": "Rage Remedy",
-    "description": "Margate's rage room experience. Perfect for birthdays, stress relief, and fun. Features choice of items, playlists, footage recording, and water activities for a complete rage room experience.",
-    "city": "Margate",
+    "description": "Rage Remedy runs bookable smash sessions on Broad Street in Ramsgate, with supplied items and a bring-your-own option.",
+    "city": "Ramsgate",
     "region": "",
-    "postcode": "CT9 4JG",
+    "postcode": "CT11 8QY",
     "location": {
-      "lat": 51.368656,
-      "lng": 1.387788
+      "lat": 51.335219,
+      "lng": 1.418083
     },
     "website": "https://www.rageremedy.co.uk/",
     "phone": "+44 7543 407032",
-    "price": null,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJfzbn6IlT2UcREyPq4NM6nb0/image-1764201098081-c9e5a939.jpg",
+    "price": 30,
+    "image": "/images/venues/rage-remedy-margate-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJfzbn6IlT2UcREyPq4NM6nb0",
     "slug": "rage-remedy-margate",
     "createdAt": "2025-11-27T21:28:46.574Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://www.rageremedy.co.uk/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://www.rageremedy.co.uk/service-page/rage-room",
     "features": [
       "birthday-parties"
     ],
@@ -1142,24 +1364,40 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
-    "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
+    "minimumAgeNote": "Under-18s must be accompanied by an adult.",
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
-    "ageMin": null,
-    "sessionLengths": null,
+    "priceNote": "Standard rage room from £30 per booking. A separate bring-your-own option starts at £12.50.",
+    "bookingUrl": "https://www.rageremedy.co.uk/book-online",
+    "ageMin": 10,
+    "sessionLengths": [
+      30
+    ],
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "streetAddress": "8E Broad Street",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-remedy-margate-official.webp",
+        "alt": "Rage Remedy’s rage room",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 898,
+        "credit": "Rage Remedy",
+        "sourceUrl": "https://static.wixstatic.com/media/4e240f_554cd4763d96462dbc4528a3710da4a3~mv2.png/v1/fit/w_3000,h_1683,al_c/4e240f_554cd4763d96462dbc4528a3710da4a3~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "20d7f17c-defe-405c-97e4-642d556b5860",
     "name": "Rage Room Birmingham",
-    "description": "Birmingham's rage room and smash room experience. Perfect for anger management, stress relief, birthdays, and fun. Features sound systems, TVs, gloves, glasses, and golf equipment for a complete experience.",
+    "description": "Digbeth smash room with three themed rooms and supervised sessions for individuals, pairs and larger groups. Bookings are arranged by WhatsApp.",
     "city": "Birmingham",
     "region": "",
     "postcode": "B12 0SH",
@@ -1167,16 +1405,16 @@
       "lat": 52.4702455,
       "lng": -1.8882267
     },
-    "website": "http://www.rageroombirmingham.co.uk/",
+    "website": "https://www.rageroombirmingham.co.uk/",
     "phone": "+44 7448 349934",
-    "price": null,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJ99mUxxK9cEgRwmeXlvBHYZQ/image-1764201092030-e2ee5519.jpg",
+    "price": 34.99,
+    "image": "/images/venues/rage-room-birmingham-birmingham-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJ99mUxxK9cEgRwmeXlvBHYZQ",
     "slug": "rage-room-birmingham-birmingham",
     "createdAt": "2025-11-27T21:28:46.879Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "http://www.rageroombirmingham.co.uk/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://www.rageroombirmingham.co.uk/",
     "features": [
       "birthday-parties"
     ],
@@ -1187,31 +1425,48 @@
       "birthdays"
     ],
     "walkInsAccepted": null,
-    "onlineBooking": true,
+    "onlineBooking": false,
     "giftVouchers": true,
     "corporatePackages": null,
     "privateHire": null,
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
+    "priceNote": "Solo session £34.99 and duo session £69.98. The venue quotes for larger groups.",
+    "bookingUrl": "https://wa.me/447448349934",
     "ageMin": null,
     "sessionLengths": null,
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "streetAddress": "1 Adelaide Street, Digbeth",
+    "openingHours": [
+      "Monday-Sunday: 12:00-20:00"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-room-birmingham-birmingham-official.webp",
+        "alt": "Rage Room Birmingham logo",
+        "caption": "Logo published by the operator.",
+        "width": 1396,
+        "height": 642,
+        "credit": "Rage Room Birmingham",
+        "sourceUrl": "https://www.rageroombirmingham.co.uk/airo-assets/images/logo/horizontal",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "14b9824e-b5aa-41c2-9f44-8497a93d89fa",
     "name": "Rage Room Hull",
-    "description": "Hull city-centre rage room with a live booking presence on Caroline Place. A straightforward smash-room experience for breaking prepared items in a supervised setting.",
+    "description": "Hull city-centre rage room on Caroline Place with bookable solo, pair and group sessions. Larger parties take turns, with up to four people in the room at once.",
     "city": "Hull",
     "region": "East Yorkshire",
     "postcode": "HU2 8DR",
@@ -1219,16 +1474,16 @@
       "lat": 53.748801,
       "lng": -0.338012
     },
-    "website": "https://rageroomhull.simplybook.it/",
+    "website": "https://rageroomhull.simplybook.it/v2/",
     "phone": null,
-    "price": null,
-    "image": "/images/rage-room-hull.jpg",
+    "price": 30,
+    "image": "/images/venues/rage-room-hull-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "rage-room-hull",
     "createdAt": "2026-07-01T12:00:00.000Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://rageroomhull.simplybook.it/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://rageroomhull.simplybook.it/v2/book/",
     "activities": [
       "rage-room"
     ],
@@ -1241,20 +1496,36 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
-    "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
+    "minimumAgeNote": "Under-18s must be accompanied by an adult over 25.",
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
-    "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
-    "ageMin": null,
-    "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeNote": "Packages are listed for up to 15 guests, with at most four in the room at a time.",
+    "priceNote": "A 30-minute solo booking is £30 and the 30-minute pair session is £45.",
+    "bookingUrl": "https://rageroomhull.simplybook.it/v2/book/",
+    "ageMin": 14,
+    "sessionLengths": [
+      30,
+      90
+    ],
+    "groupSizeMin": 1,
+    "groupSizeMax": 15,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-room-hull-official.webp",
+        "alt": "Rage Room Hull logo",
+        "caption": "Logo published by the operator.",
+        "width": 800,
+        "height": 270,
+        "credit": "Rage Room Hull",
+        "sourceUrl": "https://rageroomhull.simplybook.it/uploads/rageroomhull/image_files/preview/ef11bf5640a2f837e20b7e512674f40d.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "b1b612f7-67a4-4a9d-895a-d4a13aa8b869",
@@ -1267,63 +1538,78 @@
       "lat": 52.646965,
       "lng": -1.105647
     },
-    "website": "http://www.rageroomleicester.co.uk/",
+    "website": "https://rageroomleicester.co.uk/",
     "phone": null,
-    "price": null,
-    "image": "/images/rageroomleicester.png",
+    "price": 50,
+    "image": "/images/venues/rage-room-leicester-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJRWMjqyxhd0gRIQYWoOgMn5w",
     "slug": "rage-room-leicester",
     "createdAt": "2025-12-13T23:44:24.606Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "http://www.rageroomleicester.co.uk/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://rageroomleicester.co.uk/",
     "activities": [
       "rage-room"
     ],
     "occasions": [],
     "walkInsAccepted": null,
-    "onlineBooking": null,
+    "onlineBooking": true,
     "giftVouchers": true,
     "corporatePackages": null,
     "privateHire": null,
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
     "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
-    "ageMin": null,
-    "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "priceNote": "£50 for one, £65 for two or £80 for three per session.",
+    "bookingUrl": "https://rage-room-leicester-ltd.square.site/",
+    "ageMin": 12,
+    "sessionLengths": [
+      20
+    ],
+    "groupSizeMin": 1,
+    "groupSizeMax": 3,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-room-leicester-official.webp",
+        "alt": "Still from the Rage Room Leicester operator video",
+        "caption": "Cover image published by the operator.",
+        "width": 900,
+        "height": 1600,
+        "credit": "Rage Room Leicester",
+        "sourceUrl": "https://rageroomleicester.co.uk/assets/videos/video02_poster.jpg?v=a842ce06",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "f4g5h6i7-j8k9-4l0m-n1o2-p3q4r5s6t7u8",
     "name": "Rage Rooms Leamington Spa",
-    "description": "Leamington and Warwick's first rage room and splatter room. Perfect for team building, featuring smashing appliances and \"PTR for 2\" sessions.",
+    "description": "Rage and paint-splatter venue on Longfield Road in Leamington Spa, with multiple themed smash rooms.",
     "city": "Royal Leamington Spa",
     "region": "Warwickshire",
-    "postcode": "CV34 6YA",
+    "postcode": "CV31 1XB",
     "location": {
-      "lat": 52.267,
-      "lng": -1.59
+      "lat": 52.277787,
+      "lng": -1.520146
     },
     "website": "https://ragerooms-leamingtonspa.co.uk/",
     "phone": "+44 7903 704588",
     "price": null,
-    "image": "/images/RageRoomsLeamingtonSpa.png",
+    "image": "/images/venues/rage-rooms-leamington-spa-royal-leamington-spa-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJQ3CYt-M1d0gRWoG8OH94YCo",
     "slug": "rage-rooms-leamington-spa-royal-leamington-spa",
     "createdAt": "2025-11-27T21:28:46.000Z",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://ragerooms-leamingtonspa.co.uk/",
     "features": [
       "corporate-groups",
@@ -1361,10 +1647,24 @@
       10,
       20
     ],
-    "bookingUrl": null,
+    "bookingUrl": "https://Rageroomsleamingtonspa.as.me/",
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "streetAddress": "29 Longfield Road",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-rooms-leamington-spa-royal-leamington-spa-official.webp",
+        "alt": "Rage Rooms Leamington Spa logo",
+        "caption": "Logo published by the operator.",
+        "width": 1050,
+        "height": 600,
+        "credit": "Rage Rooms Leamington Spa",
+        "sourceUrl": "https://img1.wsimg.com/isteam/ip/71968fc7-9169-4459-b05e-1e8325df6270/1000035262.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "l1m2n3o4-p5q6-4r7s-t8u9-v0w1x2y3z4a5",
@@ -1380,7 +1680,7 @@
     "website": "https://ragerooms-norwich.co.uk/",
     "phone": "+44 1603 626873",
     "price": null,
-    "image": "/images/RageRoomsNorwich.png",
+    "image": "/images/venues/rage-rooms-norwich-norwich-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "rage-rooms-norwich-norwich",
@@ -1429,7 +1729,20 @@
     "minimumAgeNote": "Child sessions start at age 6 with lighter equipment; adult sessions are age 10+.",
     "sessionDurationType": "total-booking",
     "sessionDurationNote": "The one-hour booking slot includes briefing, PPE and shared smash time.",
-    "groupSizeNote": null
+    "groupSizeNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-rooms-norwich-norwich-official.webp",
+        "alt": "Rage Rooms Norwich activity photograph",
+        "caption": "Cover image published by the operator.",
+        "width": 557,
+        "height": 400,
+        "credit": "Rage Rooms Norwich",
+        "sourceUrl": "https://ragerooms-norwich.co.uk/wp-content/uploads/2024/02/2G1A0117-Enhanced-NR-557x400.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "cmntf1qlr0000ll633z7l2wnt",
@@ -1442,16 +1755,16 @@
       "lat": 50.818825,
       "lng": 0.270878
     },
-    "website": "https://ragex-treme.co.uk",
+    "website": "https://ragex-treme.co.uk/",
     "phone": "01323 912990",
-    "price": 19.5,
-    "image": "/images/rageroom_Polegate1.jpg",
+    "price": 22,
+    "image": "/images/venues/rage-x-treme-polegate-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJL-M5aZ1x30cRJ3_t7Jfq1_0",
     "slug": "rage-x-treme-polegate",
     "createdAt": "2026-04-10T21:26:38.319Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://ragex-treme.co.uk",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://ragex-treme.co.uk/",
     "activities": [
       "rage-room",
       "axe-throwing"
@@ -1476,12 +1789,12 @@
     "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": "Bring-your-own rage-room sessions start at £19.50 per person; supplied-item packages start at £29.50.",
+    "priceNote": "Bring-your-own rage sessions start at £22 per person. Packages that include smashables start at £29.50.",
     "ageMin": 8,
     "sessionLengths": [
       30
     ],
-    "bookingUrl": null,
+    "bookingUrl": "https://ecom.roller.app/ragextreme/unleashtherage/en/home",
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
@@ -1491,6 +1804,19 @@
       "birthday-parties",
       "hen-stag-parties",
       "accessible-venue"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-x-treme-polegate-official.webp",
+        "alt": "Rage X-Treme logo",
+        "caption": "Logo published by the operator.",
+        "width": 1585,
+        "height": 1560,
+        "credit": "Rage X-treme",
+        "sourceUrl": "https://ragex-treme.co.uk/wp-content/uploads/2024/10/ragex-logo.png",
+        "authorised": false
+      }
     ]
   },
   {
@@ -1507,7 +1833,7 @@
     "website": "https://www.ragingbath.com/",
     "phone": null,
     "price": null,
-    "image": "/images/raging-bath.jpg",
+    "image": "/images/venues/raging-bath-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "raging-bath",
@@ -1539,7 +1865,20 @@
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/raging-bath-official.webp",
+        "alt": "Raging Bath venue photograph",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Raging Bath",
+        "sourceUrl": "https://static.wixstatic.com/media/8477de_75578365f10749c68d6da40d0cba4bd8~mv2.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "b5c6d7e8-f9a0-4b1c-d2e3-f4g5h6i7j8k9",
@@ -1555,7 +1894,7 @@
     "website": "https://whitewolfs.co.uk/smash-room",
     "phone": "07763 044927",
     "price": 60,
-    "image": "/images/SMASHITHuddersfield.png",
+    "image": "/images/venues/smash-it-huddersfield-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJm5G1QYzFe0gRnbN4QddB5iQ",
     "slug": "smash-it-huddersfield",
@@ -1594,12 +1933,25 @@
     "bookingUrl": null,
     "groupSizeMin": null,
     "groupSizeMax": null,
-    "packages": null
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/smash-it-huddersfield-official.webp",
+        "alt": "White Wolf’s Smash It group session",
+        "caption": "Cover image published by the operator.",
+        "width": 1240,
+        "height": 618,
+        "credit": "SMASH IT",
+        "sourceUrl": "https://img1.wsimg.com/isteam/ip/d9dd0b29-afa1-4821-a579-2c90cec71745/smash.jpg/:/cr=t:16.78%25,l:0%25,w:100%25,h:66.44%25/rs=w:1240,h:620,cg:true",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "93667b86-efd4-4378-ac72-3b01838dfe01",
     "name": "Smash It Rage Room Ltd",
-    "description": "London's premier rage room and smash room experience. Perfect for anger management, stress relief, and fun. Features steam, speakers, silver items, bottles of water, and frustration relief activities.",
+    "description": "Smash It Rage Rooms in the SE9 area of London offers three rage-room packages from 15 to 45 minutes.",
     "city": "London",
     "region": "",
     "postcode": "SE9 3BA",
@@ -1607,16 +1959,16 @@
       "lat": 51.4295873,
       "lng": 0.0567488
     },
-    "website": "http://smashitragerooms.co.uk/",
+    "website": "https://smashitragerooms.co.uk/",
     "phone": "+44 7359 207511",
-    "price": null,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJO4RR4D6r2EcRd-t7UC_2sts/image-1764201094922-5975ea39.jpg",
+    "price": 25,
+    "image": "/images/venues/smash-it-rage-room-ltd-london-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJO4RR4D6r2EcRd-t7UC_2sts",
     "slug": "smash-it-rage-room-ltd-london",
     "createdAt": "2025-11-27T21:28:46.787Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "http://smashitragerooms.co.uk/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://smashitragerooms.co.uk/book/",
     "activities": [
       "rage-room"
     ],
@@ -1629,25 +1981,43 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
     "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
-    "ageMin": null,
-    "sessionLengths": null,
+    "priceNote": "Bronze session £25 for 15 minutes, Silver £50 for 30 minutes and Gold £100 for 45 minutes.",
+    "bookingUrl": "https://smashitragerooms.co.uk/book/",
+    "ageMin": 12,
+    "sessionLengths": [
+      15,
+      30,
+      45
+    ],
     "groupSizeMin": null,
     "groupSizeMax": null,
     "packages": null,
-    "features": []
+    "features": [],
+    "streetAddress": "7–9 The Mound",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/smash-it-rage-room-ltd-london-official.webp",
+        "alt": "Smash It Rage Rooms venue photograph",
+        "caption": "Cover image published by the operator.",
+        "width": 1280,
+        "height": 960,
+        "credit": "Smash It Rage Room Ltd",
+        "sourceUrl": "https://smashitragerooms.co.uk/wp-content/uploads/2025/06/IMG_6493.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "e398d7a1-8d2b-4c5e-8f92-7f3e6a123456",
     "name": "Smash Palace",
-    "description": "Lincoln rage room at Greetwell Hollow. Booking-only sessions accommodate one to four people, with safety gear, briefing and smashables included.",
+    "description": "Lincoln rage room at Greetwell Hollow with 15-, 20- and 25-minute sessions. Standard packages take up to six people, with separate bookings for larger groups.",
     "city": "Lincoln",
     "region": "Lincolnshire",
     "postcode": "LN3 4NR",
@@ -1657,21 +2027,21 @@
     },
     "website": "https://smashpalace.co.uk/",
     "phone": "+44 1522 701639",
-    "price": 30,
-    "image": "/images/SmashPalaceLincoln.png",
+    "price": 35,
+    "image": "/images/venues/smash-palace-lincoln-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJ340U5Z5beEgR9ekK-PPLZcU",
     "slug": "smash-palace-lincoln",
     "createdAt": "2025-11-27T21:28:46.000Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://smashpalace.co.uk/about",
-    "priceNote": "Quick Smash sessions start at £30 per person.",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://smashpalace.co.uk/sessions",
+    "priceNote": "Quick Smash starts at £35 per person for groups of two to six.",
     "openingHours": [
       "Wednesday-Friday: 16:00-21:00",
-      "Saturday-Sunday: 12:00-21:00"
+      "Saturday-Sunday: 10:00-21:00"
     ],
     "groupSizeMin": 1,
-    "groupSizeMax": 4,
+    "groupSizeMax": 6,
     "activities": [
       "rage-room"
     ],
@@ -1692,23 +2062,37 @@
     "reviewCount": null,
     "priceCurrency": "GBP",
     "priceUnit": "per-person",
-    "minimumAgeNote": null,
+    "minimumAgeNote": "Under-18s must have a participating adult.",
     "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
-    "groupSizeNote": null,
+    "groupSizeNote": "Standard sessions take up to six depending on the package. The operator advertises separate group bookings for 7–18.",
     "sessionLengths": [
       15,
       20,
       25
     ],
-    "bookingUrl": null,
-    "ageMin": null,
+    "bookingUrl": "https://smashpalace.co.uk/book",
+    "ageMin": 12,
     "packages": null,
     "features": [
       "corporate-groups",
       "birthday-parties",
       "hen-stag-parties",
       "couples"
+    ],
+    "streetAddress": "Greetwell Hollow, Crofton Drive",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/smash-palace-lincoln-official.webp",
+        "alt": "Smash Palace logo",
+        "caption": "Logo published by the operator.",
+        "width": 746,
+        "height": 746,
+        "credit": "Smash Palace",
+        "sourceUrl": "https://smashpalace.co.uk/images/site-logo.jpg",
+        "authorised": false
+      }
     ]
   },
   {
@@ -1725,13 +2109,13 @@
     "website": "https://www.smashspace.co.uk/",
     "phone": "+44 330 229 4425",
     "price": 49.99,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJ2YzKCzx3fkgRpzDhVtmild8/image-1764201094888-d53dc744.jpg",
+    "image": "/images/venues/smash-space-uk-newcastle-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJ2YzKCzx3fkgRpzDhVtmild8",
     "slug": "smash-space-uk-newcastle",
     "createdAt": "2025-11-27T21:28:46.834Z",
     "lastVerified": "2026-08-19",
-    "sourceUrl": "https://www.smashspace.co.uk/home",
+    "sourceUrl": "https://www.smashspace.co.uk/rage-rooms",
     "features": [
       "birthday-parties"
     ],
@@ -1765,17 +2149,32 @@
     "priceCurrency": "GBP",
     "priceUnit": "per-group",
     "minimumAgeNote": "The venue publishes rage-room sessions from age 4; check the selected package before booking.",
-    "sessionDurationType": null,
+    "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
     "groupSizeNote": null,
     "bookingUrl": "https://smashspaceuk.resova.co.uk/",
-    "sessionLengths": null,
-    "packages": null
+    "sessionLengths": [
+      15
+    ],
+    "packages": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/smash-space-uk-newcastle-official.webp",
+        "alt": "Smash Space UK rage room cover",
+        "caption": "Cover image published by the operator.",
+        "width": 720,
+        "height": 376,
+        "credit": "Smash Space UK",
+        "sourceUrl": "https://static.wixstatic.com/media/693dfa_6847ab0eec274fdf9365f8e20c15799af000.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a9b8c7d6-e5f4-4321-9a8b-7c6d5e4f3a2b",
     "name": "The Break Rooms",
-    "description": "Leominster smash room at Station Yard Industrial Estate. Pre-booked 20-minute sessions include PPE, 40+ breakables and a larger furniture item.",
+    "description": "Leominster smash room previously advertised at Station Yard Industrial Estate. Current sessions and booking availability are unconfirmed.",
     "city": "Leominster",
     "region": "Herefordshire",
     "postcode": "HR6 8TW",
@@ -1785,27 +2184,23 @@
     },
     "website": "https://www.dayoutwiththekids.co.uk/attractions/thebreakrooms-o1u8r400",
     "phone": "+44 7454 798515",
-    "price": 40,
-    "image": "/images/the-break-rooms-leominster.jpg",
-    "verified": true,
+    "price": null,
+    "image": null,
+    "verified": false,
     "googlePlaceId": null,
     "slug": "the-break-rooms-leominster",
     "createdAt": "2026-07-25T21:32:58.715Z",
     "lastVerified": "2026-08-19",
     "sourceUrl": "https://www.dayoutwiththekids.co.uk/attractions/thebreakrooms-o1u8r400",
-    "sessionLengths": [
-      20
-    ],
+    "sessionLengths": null,
     "features": [
       "birthday-parties"
     ],
-    "priceNote": "£40 per room for up to two people; a third participant costs £10 extra.",
-    "ageMin": 12,
-    "openingHours": [
-      "Monday-Sunday: 10:00-20:00 (pre-booking required)"
-    ],
-    "groupSizeMin": 1,
-    "groupSizeMax": 3,
+    "priceNote": null,
+    "ageMin": null,
+    "openingHours": null,
+    "groupSizeMin": null,
+    "groupSizeMax": null,
     "activities": [
       "rage-room"
     ],
@@ -1822,14 +2217,15 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-room",
+    "priceCurrency": null,
+    "priceUnit": null,
     "minimumAgeNote": null,
-    "sessionDurationType": "published-session",
+    "sessionDurationType": null,
     "sessionDurationNote": null,
     "groupSizeNote": null,
     "bookingUrl": null,
-    "packages": null
+    "packages": null,
+    "media": []
   },
   {
     "id": "b4e2d9f3-0e5c-4b8a-c723-9f6e4d0b2a15",
@@ -1837,20 +2233,20 @@
     "description": "Swindon rage room offering supervised smash sessions with protective equipment. Published sessions are 20 minutes for two or three people, or 30 minutes for a group of four.",
     "city": "Swindon",
     "region": "Wiltshire",
-    "postcode": "SN2 2DS",
+    "postcode": "SN2 2PJ",
     "location": {
-      "lat": 51.570811,
-      "lng": -1.804881
+      "lat": 51.571853,
+      "lng": -1.804632
     },
     "website": "https://therabbithole.rocks/",
     "phone": null,
     "price": 30,
-    "image": "/images/the-rabbit-hole-rage-room-swindon.jpg",
+    "image": "/images/venues/the-rabbit-hole-rage-room-swindon-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJyQX-MtJFcUgR9Q4m0iRcg5U",
     "slug": "the-rabbit-hole-rage-room-swindon",
     "createdAt": "2026-06-02T12:00:00.000Z",
-    "lastVerified": "2026-10-20",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://therabbithole.rocks/",
     "features": [
       "hen-stag-parties"
@@ -1863,7 +2259,7 @@
       "stag-parties"
     ],
     "walkInsAccepted": null,
-    "onlineBooking": null,
+    "onlineBooking": false,
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": null,
@@ -1877,7 +2273,7 @@
     "sessionDurationNote": null,
     "groupSizeNote": null,
     "priceNote": "£30 per person for four people (30 minutes); £35 per person for two or three people (20 minutes).",
-    "bookingUrl": "https://therabbithole.rocks/",
+    "bookingUrl": "https://wa.me/message/RW5PX3ZZOOW2C1",
     "ageMin": null,
     "sessionLengths": [
       20,
@@ -1885,12 +2281,26 @@
     ],
     "groupSizeMin": 2,
     "groupSizeMax": 4,
-    "packages": null
+    "packages": null,
+    "streetAddress": "Room 59, BSS House, Cheney Manor",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-rabbit-hole-rage-room-swindon-official.webp",
+        "alt": "The Rabbit Hole Rage Room branded wall",
+        "caption": "Cover image published by the operator.",
+        "width": 1024,
+        "height": 1024,
+        "credit": "The Rabbit Hole Rage Room",
+        "sourceUrl": "https://therabbithole.rocks/wp-content/uploads/2026/06/the-rabbit-hole-1.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "6eede7dc-117a-4e28-a4b7-57c8e67e7696",
     "name": "The Rage House",
-    "description": "Newcastle's premier rage room and smash room experience. Features axe throwing, airsoft, and rage room activities. Enjoy drinks, protective gear, and competitive fun.",
+    "description": "Newcastle-under-Lyme venue with a private rage room, axe throwing and an airsoft target range.",
     "city": "Newcastle-under-Lyme",
     "region": "",
     "postcode": "ST5 1QQ",
@@ -1900,14 +2310,14 @@
     },
     "website": "https://www.theragehouse.com/",
     "phone": "+44 1782 204392",
-    "price": null,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJ2R0ziCVDekgRCv7JBCT8k0w/image-1764201103388-e9545eb1.jpg",
-    "verified": false,
+    "price": 65,
+    "image": null,
+    "verified": true,
     "googlePlaceId": "ChIJ2R0ziCVDekgRCv7JBCT8k0w",
     "slug": "the-rage-house-newcastle-under-lyme",
     "createdAt": "2025-11-27T21:28:46.261Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://www.theragehouse.com/",
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://www.theragehouse.com/book-online",
     "activities": [
       "rage-room",
       "axe-throwing",
@@ -1915,27 +2325,31 @@
     ],
     "occasions": [],
     "walkInsAccepted": null,
-    "onlineBooking": null,
+    "onlineBooking": true,
     "giftVouchers": null,
     "corporatePackages": null,
     "privateHire": null,
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
     "minimumAgeNote": null,
-    "sessionDurationType": null,
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "priceNote": null,
-    "bookingUrl": null,
+    "priceNote": "Rage room from £65 for a 30-minute booking for up to four players.",
+    "bookingUrl": "https://www.theragehouse.com/book-online",
     "ageMin": null,
-    "sessionLengths": null,
+    "sessionLengths": [
+      30
+    ],
     "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeMax": 4,
     "packages": null,
-    "features": []
+    "features": [],
+    "streetAddress": "76 High Street",
+    "media": []
   },
   {
     "id": "0ca388aa-95ca-4ec8-b4e1-f11221888369",
@@ -1951,12 +2365,12 @@
     "website": "https://snakeroom.co.uk/",
     "phone": null,
     "price": 50,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJp8f9yISFeUgRxtoo5qRwsOc/image-1764201103602-d3464978.png",
-    "verified": false,
+    "image": null,
+    "verified": true,
     "googlePlaceId": "ChIJp8f9yISFeUgRxtoo5qRwsOc",
     "slug": "the-snake-room-urban-axe-throwing-chesterfield",
     "createdAt": "2025-11-27T21:28:46.300Z",
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-11-27",
     "sourceUrl": "https://snakeroom.co.uk/booking/rageroom/",
     "features": [
       "birthday-parties"
@@ -1990,7 +2404,8 @@
     "sessionDurationType": "activity-time",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "ageMin": null
+    "ageMin": null,
+    "media": []
   },
   {
     "id": "ba70cd2a-780d-4081-ba5b-113a31da0512",
@@ -2006,7 +2421,7 @@
     "website": "https://www.urbanxtreme.co.uk/rage-room-colchester/",
     "phone": "+44 1206 577974",
     "price": 34.99,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJAWc27UkF2UcRDLBMWoV60xk/image-1764201098104-0da7c756.jpg",
+    "image": "/images/venues/urban-xtreme-colchester-colchester-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJAWc27UkF2UcRDLBMWoV60xk",
     "slug": "urban-xtreme-colchester-colchester",
@@ -2056,7 +2471,20 @@
     "minimumAgeNote": "Rage room minimum age is 8; under-18s require adult supervision. Airsoft is 12+.",
     "sessionDurationType": "activity-time",
     "sessionDurationNote": "30 minutes of smash time; the venue advises allowing about one hour overall.",
-    "groupSizeNote": null
+    "groupSizeNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/urban-xtreme-colchester-colchester-official.webp",
+        "alt": "Urban Xtreme Colchester’s rage room",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Urban Xtreme Colchester",
+        "sourceUrl": "https://cdn.marblism.com/u02Ia2QXi58.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "8180bcc9-d696-4fe5-85b2-186bd4a6526b",
@@ -2149,7 +2577,7 @@
     "website": "https://theactivitydome.com/activities/weston-rage-rooms/",
     "phone": "+44 1934 707150",
     "price": 24.5,
-    "image": "https://storage.googleapis.com/directorly-listings/1b00dd9a-7a25-45c0-8696-e15860b13687/ChIJX6iq6OH5cUgReHLJUqtGY_k/image-1764201103382-c837610a.jpg",
+    "image": "/images/venues/the-activity-dome-weston-super-mare-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJX6iq6OH5cUgReHLJUqtGY_k",
     "slug": "the-activity-dome-weston-super-mare",
@@ -2205,6 +2633,19 @@
         "description": "High-energy paint splattering with protective equipment; up to four people can use the room per session.",
         "url": "https://theactivitydome.com/activities/paint-mayhem/"
       }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-activity-dome-weston-super-mare-official.webp",
+        "alt": "Weston Rage Rooms logo",
+        "caption": "Logo published by the operator.",
+        "width": 200,
+        "height": 165,
+        "credit": "Weston Rage Rooms at The Activity Dome",
+        "sourceUrl": "https://theactivitydome.com/wp-content/uploads/2024/06/WETSON-RAGE-ROOMS-small-logo.png",
+        "authorised": false
+      }
     ]
   },
   {
@@ -2220,16 +2661,20 @@
     },
     "website": "https://www.wreckitroom.co.uk/",
     "phone": "01224 506427",
-    "price": null,
-    "image": "/images/Wreck-ItRoomAberdeen.png",
+    "price": 80,
+    "image": "/images/venues/wreck-it-room-aberdeen-official.webp",
     "verified": true,
     "googlePlaceId": "ChIJgWRX6WQPhEgRmJ0HbJ0yhX4",
     "slug": "wreck-it-room-aberdeen",
     "createdAt": "2025-11-27T21:28:46.000Z",
-    "lastVerified": "2026-08-19",
-    "sourceUrl": "https://www.wreckitroom.co.uk/",
-    "sessionLengths": null,
-    "priceNote": null,
+    "lastVerified": "2026-11-27",
+    "sourceUrl": "https://www.wreckitroom.co.uk/wreckit",
+    "sessionLengths": [
+      30,
+      60,
+      120
+    ],
+    "priceNote": "Wrecking Ball is £80 for up to four people. Larger groups and parties have separate packages.",
     "ageMin": 8,
     "openingHours": [
       "Monday–Thursday: closed",
@@ -2258,217 +2703,30 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-room",
     "minimumAgeNote": "Under-18 sessions are available from age 8 with adult supervision.",
-    "sessionDurationType": null,
+    "sessionDurationType": "published-session",
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "bookingUrl": null,
+    "bookingUrl": "https://www.wreckitroom.co.uk/wreckit",
     "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeMax": 18,
     "packages": null,
-    "streetAddress": "Unit 22, Murcar Commercial Park, Bridge of Don"
-  },
-  {
-    "id": "24f0dae6-3b7a-459f-b6c6-c77b2485a6ed",
-    "name": "TimberJacks Shrewsbury",
-    "description": "Standalone Shrewsbury axe-throwing venue with coached sessions, five lanes and bookable party formats. The branch is one of four current locations listed by TimberJacks.",
-    "locationType": "fixed-venue",
-    "streetAddress": "Unit 49 Flexspace, Stafford Drive, Battlefield Enterprise Park",
-    "city": "Shrewsbury",
-    "region": "Shropshire",
-    "postcode": "SY1 3FE",
-    "location": {
-      "lat": 52.745656,
-      "lng": -2.73502
-    },
-    "website": "https://timberjacks.club/shrewsbury-sub/index",
-    "bookingUrl": "https://timberjacks.club/shrewsbury-sub/index",
-    "phone": "+44 1743 624232",
-    "price": 22,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-person",
-    "priceNote": "Published standard-session price for 45 minutes; longer sessions cost more and online pre-purchase discounts may apply.",
-    "ageMin": 8,
-    "lastVerified": "2026-08-20",
-    "sessionLengths": [
-      45,
-      60,
-      75
-    ],
-    "sessionDurationType": "published-session",
-    "groupSizeMin": 1,
-    "groupSizeMax": 16,
-    "sourceUrl": "https://timberjacks.club/",
-    "image": "/images/venues/timberjacks-shrewsbury.jpg",
-    "verified": false,
-    "googlePlaceId": null,
-    "slug": "timberjacks-shrewsbury",
-    "createdAt": "2026-08-20T09:04:00.000Z",
-    "activities": [
-      "axe-throwing"
-    ],
-    "occasions": [
-      "birthdays",
-      "corporate-team-building",
-      "kids"
-    ],
-    "onlineBooking": true,
-    "giftVouchers": true,
-    "corporatePackages": true,
-    "privateHire": true,
-    "accessibility": true
-  },
-  {
-    "id": "952ce37c-3776-405d-85e8-01a87abfb090",
-    "name": "TimberJacks Kidderminster",
-    "description": "Standalone Kidderminster axe-throwing venue with ten lanes, coached sessions and party booking formats. The official operator site confirms the current branch address and booking options.",
-    "locationType": "fixed-venue",
-    "streetAddress": "Unit E, Green Street",
-    "city": "Kidderminster",
-    "region": "Worcestershire",
-    "postcode": "DY10 1RD",
-    "location": {
-      "lat": 52.382902,
-      "lng": -2.248067
-    },
-    "website": "https://timberjacks.club/kidderminster-sub/index",
-    "bookingUrl": "https://timberjacks.club/kidderminster-sub/index",
-    "phone": "+44 1562 310041",
-    "price": 22,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-person",
-    "priceNote": "Published standard-session price for 45 minutes; longer sessions cost more and online pre-purchase discounts may apply.",
-    "ageMin": 8,
-    "lastVerified": "2026-08-20",
-    "sessionLengths": [
-      45,
-      60,
-      75
-    ],
-    "sessionDurationType": "published-session",
-    "groupSizeMin": 1,
-    "groupSizeMax": 40,
-    "sourceUrl": "https://timberjacks.club/",
-    "image": "/images/venues/timberjacks-kidderminster.jpg",
-    "verified": false,
-    "googlePlaceId": null,
-    "slug": "timberjacks-kidderminster",
-    "createdAt": "2026-08-20T09:05:00.000Z",
-    "activities": [
-      "axe-throwing"
-    ],
-    "occasions": [
-      "birthdays",
-      "corporate-team-building",
-      "kids"
-    ],
-    "onlineBooking": true,
-    "giftVouchers": true,
-    "corporatePackages": true,
-    "privateHire": true,
-    "accessibility": true
-  },
-  {
-    "id": "10c7e7c4-d7f6-406a-8c1d-793c83c6a2ca",
-    "name": "TimberJacks Leeds",
-    "description": "Standalone Leeds axe-throwing venue at Burley Hill Trading Estate with ten lanes, coached sessions and party bookings. The official branch page publishes current hours and location details.",
-    "locationType": "fixed-venue",
-    "streetAddress": "Unit B2 Flexspace, Burley Hill Trading Estate, Burley Road",
-    "city": "Leeds",
-    "region": "West Yorkshire",
-    "postcode": "LS4 2PU",
-    "location": {
-      "lat": 53.810294,
-      "lng": -1.586065
-    },
-    "website": "https://timberjacks.club/leeds-sub/index",
-    "bookingUrl": "https://timberjacks.club/leeds-sub/index",
-    "phone": "+44 113 418 2177",
-    "price": 22,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-person",
-    "priceNote": "Published standard-session price for 45 minutes; longer sessions cost more and online pre-purchase discounts may apply.",
-    "ageMin": 8,
-    "lastVerified": "2026-08-20",
-    "sessionLengths": [
-      45,
-      60,
-      75
-    ],
-    "sessionDurationType": "published-session",
-    "groupSizeMin": 1,
-    "groupSizeMax": 40,
-    "sourceUrl": "https://timberjacks.club/leeds-sub/index",
-    "image": "/images/venues/timberjacks-leeds.jpg",
-    "verified": false,
-    "googlePlaceId": null,
-    "slug": "timberjacks-leeds",
-    "createdAt": "2026-08-20T09:06:00.000Z",
-    "activities": [
-      "axe-throwing"
-    ],
-    "occasions": [
-      "birthdays",
-      "corporate-team-building",
-      "kids"
-    ],
-    "onlineBooking": true,
-    "giftVouchers": true,
-    "corporatePackages": true,
-    "privateHire": true,
-    "accessibility": true
-  },
-  {
-    "id": "563f045c-e8b2-4fb6-93fc-dcb55cea9280",
-    "name": "TimberJacks Liverpool",
-    "description": "Standalone Liverpool axe-throwing venue with twelve lanes, coached sessions and group party formats. The official operator site confirms the Long Lane branch and online booking.",
-    "locationType": "fixed-venue",
-    "streetAddress": "Unit 3 (rear), Dairy Business Park, Long Lane",
-    "city": "Liverpool",
-    "region": "Merseyside",
-    "postcode": "L9 7BD",
-    "location": {
-      "lat": 53.45952,
-      "lng": -2.94922
-    },
-    "website": "https://timberjacks.club/liverpool-sub/index",
-    "bookingUrl": "https://timberjacks.club/liverpool-sub/index",
-    "phone": "+44 151 374 0193",
-    "price": 22,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-person",
-    "priceNote": "Published standard-session price for 45 minutes; longer sessions cost more and online pre-purchase discounts may apply.",
-    "ageMin": 8,
-    "lastVerified": "2026-08-20",
-    "sessionLengths": [
-      45,
-      60,
-      75
-    ],
-    "sessionDurationType": "published-session",
-    "groupSizeMin": 1,
-    "groupSizeMax": 40,
-    "sourceUrl": "https://timberjacks.club/",
-    "image": "/images/venues/timberjacks-liverpool.jpg",
-    "verified": false,
-    "googlePlaceId": null,
-    "slug": "timberjacks-liverpool",
-    "createdAt": "2026-08-20T09:07:00.000Z",
-    "activities": [
-      "axe-throwing"
-    ],
-    "occasions": [
-      "birthdays",
-      "corporate-team-building",
-      "kids"
-    ],
-    "onlineBooking": true,
-    "giftVouchers": true,
-    "corporatePackages": true,
-    "privateHire": true,
-    "accessibility": true
+    "streetAddress": "Unit 22, Murcar Commercial Park, Bridge of Don",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/wreck-it-room-aberdeen-official.webp",
+        "alt": "Wreck-It Room logo",
+        "caption": "Logo published by the operator.",
+        "width": 1000,
+        "height": 1000,
+        "credit": "Wreck-It Room",
+        "sourceUrl": "https://static.wixstatic.com/media/e62e09_3a55aeafb5a94ecaa544661da0be8ef5~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "f940df68-1744-480a-9e45-75faabc90602",
@@ -2518,7 +2776,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/lumberjack-axe-throwing-swansea.png",
+        "alt": "Lumberjack Axe Throwing Swansea operator logo",
+        "caption": "Logo published by the operator.",
+        "width": 1385,
+        "height": 625,
+        "credit": "Lumberjack Axe Throwing Swansea",
+        "sourceUrl": "https://swansealumberjackaxethrowing.co.uk/wp-content/uploads/2022/04/Asset-124.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "fc958e7c-6b8c-4508-adb2-836c50d0a7d5",
@@ -2568,7 +2839,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/lumberjack-axe-throwing-cardiff.png",
+        "alt": "Lumberjack Axe Throwing Cardiff operator logo",
+        "caption": "Logo published by the operator.",
+        "width": 1385,
+        "height": 625,
+        "credit": "Lumberjack Axe Throwing Cardiff",
+        "sourceUrl": "https://lumberjackaxethrowing.co.uk/wp-content/uploads/2022/04/Asset-124.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "d1a09afe-2978-4940-8c1b-9d714c8c860c",
@@ -2583,20 +2867,22 @@
       "lat": 54.60871,
       "lng": -5.926492
     },
-    "website": "https://blackaxethrowing.com/belfast/",
-    "bookingUrl": "https://blackaxethrowing.com/belfast/",
+    "website": "https://www.blackaxethrowing.com/",
+    "bookingUrl": "https://www.blackaxethrowing.com/",
     "phone": "+44 7809 351301",
-    "price": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "price": 24,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "ageMin": 16,
-    "minimumAgeNote": "Under-16s cannot throw; ages 16-17 must book with an adult who co-signs the waiver.",
-    "lastVerified": "2026-08-20",
-    "sessionLengths": null,
+    "minimumAgeNote": "Standard sessions are 16+. Junior sessions for ages 10 and up are available by arrangement.",
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      60
+    ],
     "groupSizeMin": 1,
-    "groupSizeMax": 30,
-    "sourceUrl": "https://blackaxethrowing.com/belfast/",
-    "image": "/images/venues/black-axe-throwing-belfast.png",
+    "groupSizeMax": 24,
+    "sourceUrl": "https://www.blackaxethrowing.com/",
+    "image": "/images/venues/black-axe-throwing-belfast-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "black-axe-throwing-belfast",
@@ -2609,7 +2895,22 @@
     "giftVouchers": true,
     "corporatePackages": null,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "sessionDurationType": "published-session",
+    "priceNote": "Standard Belfast axe throwing is £24 per person.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/black-axe-throwing-belfast-official.webp",
+        "alt": "Black Axe Throwing’s Belfast axe lane",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Black Axe Throwing Belfast",
+        "sourceUrl": "https://images.squarespace-cdn.com/content/6aea58f7895fe5316430481e/029caa0b-b076-4d20-8f4e-55d72da93179/SAB07691.jpg?format=2500w&content-type=image%2Fjpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "4be3ddaa-8098-4b05-8ed0-7a5a19be4a47",
@@ -2655,7 +2956,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/game-of-throwing-edinburgh.webp",
+        "alt": "Game of Throwing Edinburgh operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1500,
+        "height": 844,
+        "credit": "Game of Throwing Edinburgh",
+        "sourceUrl": "https://static1.squarespace.com/static/5f96ae852e14f81cac176e94/t/67095923fa31ff3f478ff70a/1728665891792/0F6A2249.jpg?format=1500w",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "72da9468-7f39-4dfc-91d0-38786325bafe",
@@ -2671,14 +2985,14 @@
       "lng": -0.122238
     },
     "website": "https://splatterroomstudio.co.uk/",
-    "bookingUrl": "https://splatterroomstudio.co.uk/",
+    "bookingUrl": "https://splatterroomstudio.co.uk/book-now-1",
     "phone": "+44 208 159 1191",
-    "price": 38,
+    "price": 42,
     "priceCurrency": "GBP",
     "priceUnit": "per-person",
-    "priceNote": "Published starting price for 60-minute classic or glow-in-the-dark splatter sessions.",
-    "ageMin": null,
-    "lastVerified": "2026-08-20",
+    "priceNote": "Classic and neon sessions are £42 per child aged 3–15 and £46 per adult.",
+    "ageMin": 3,
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       60
     ],
@@ -2703,7 +3017,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-room-studio-london.jpg",
+        "alt": "The Splatter Room Studio operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1536,
+        "height": 1024,
+        "credit": "The Splatter Room Studio",
+        "sourceUrl": "https://img1.wsimg.com/isteam/ip/e0e6fd8f-db5a-45a2-a38a-7997f4bdfabd/blob-433c809.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "f6193219-c884-49f8-a1b8-dd5325589a74",
@@ -2718,25 +3045,25 @@
       "lat": 51.494983,
       "lng": -0.099338
     },
-    "website": "https://www.kedistudio.co.uk/",
-    "bookingUrl": "https://www.kedistudio.co.uk/booking",
+    "website": "https://kedistudio.co.uk/elephant-and-castle/",
+    "bookingUrl": "https://kedistudio.co.uk/elephant-and-castle/book/",
     "phone": "+44 7513 631818",
-    "price": 43,
+    "price": 35,
     "priceCurrency": "GBP",
     "priceUnit": "per-person",
-    "priceNote": "The lowest individual published price is the under-16 session; adult sessions start at £45.",
+    "priceNote": "Standard splatter painting is £35 for an under-16s ticket or £38 for an adult. Shared canvases and UV sessions have separate prices.",
     "ageMin": 3,
     "minimumAgeNote": "Children under 16 require an adult supervisor. Under-6s can share a station with an adult.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       60
     ],
     "sessionDurationType": "published-session",
     "groupSizeMin": 1,
-    "groupSizeMax": 32,
+    "groupSizeMax": null,
     "groupSizeNote": "Capacity of up to 32 reported by the venue; contact the studio to arrange larger groups.",
-    "sourceUrl": "https://www.kedistudio.co.uk/pricing",
-    "image": "/images/venues/kedi-studio-london.webp",
+    "sourceUrl": "https://kedistudio.co.uk/elephant-and-castle/",
+    "image": "/images/venues/kedi-studio-london-official.webp",
     "claimed": true,
     "verified": true,
     "googlePlaceId": null,
@@ -2761,38 +3088,43 @@
       "accessible-venue"
     ],
     "walkInsAccepted": false,
-    "openingHours": [
-      "Monday 12:00–19:00",
-      "Tuesday 12:00–19:00",
-      "Wednesday 12:00–19:00",
-      "Thursday 12:00–19:00",
-      "Friday 10:00–21:00",
-      "Saturday 10:00–21:00",
-      "Sunday 10:00–19:00"
-    ],
+    "openingHours": null,
     "packages": [
       {
-        "name": "Adult",
-        "price": 45
+        "name": "Child",
+        "price": 35
       },
       {
-        "name": "Child",
-        "price": 43
+        "name": "Adult",
+        "price": 38
       },
       {
         "name": "Adult + Child (Shared Canvas)",
-        "price": 48
+        "price": 43
       },
       {
-        "name": "Couple’s Session (Shared Canvas)",
-        "price": 55
+        "name": "Two Adults (Shared Canvas)",
+        "price": 45
       }
     ],
     "onlineBooking": true,
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/kedi-studio-london-official.webp",
+        "alt": "Kedi Studio logo",
+        "caption": "Logo published by the operator.",
+        "width": 917,
+        "height": 300,
+        "credit": "Kedi Studio",
+        "sourceUrl": "https://kedistudio.co.uk/wp-content/themes/kedi-studios/assets/images/logo/logo-horizontal.png?v=1795266867",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "9ca282f6-789c-4daf-a39a-dca79e0b53f9",
@@ -2841,7 +3173,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/paint-splat-manchester.jpg",
+        "alt": "Paint Splat operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1000,
+        "height": 750,
+        "credit": "Paint Splat",
+        "sourceUrl": "https://www.paintsplat.co.uk/wp-content/uploads/2024/09/go-neon.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "e736f56c-de79-4ad4-b832-e42567a4de76",
@@ -2891,7 +3236,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splash-art-liverpool.webp",
+        "alt": "Splash Art Liverpool operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 561,
+        "height": 425,
+        "credit": "Splash Art Liverpool",
+        "sourceUrl": "https://splashart.uk/wp-content/uploads/2026/04/ezgif-5d6d0d4daade7994.webp",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "de37e1bf-8c81-4cbd-9a57-5ba3f332be63",
@@ -2941,7 +3299,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splash-and-glow-edinburgh.png",
+        "alt": "Splash & Glow Edinburgh operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1200,
+        "height": 630,
+        "credit": "Splash & Glow Edinburgh",
+        "sourceUrl": "https://www.splashandglow.co.uk/og-image.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "6238e8ee-9b36-4b2f-a3f5-c77a1ad01d9e",
@@ -2996,7 +3367,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splash-house.jpg",
+        "alt": "Splash House Milton Keynes operator cover image",
+        "caption": "Shared operator image used across branches.",
+        "width": 930,
+        "height": 829,
+        "credit": "Splash House Milton Keynes",
+        "sourceUrl": "https://static.wixstatic.com/media/7a205f_e622247cf6734c05bafd7913b699b35c~mv2.jpg/v1/fit/w_2500,h_1330,al_c/7a205f_e622247cf6734c05bafd7913b699b35c~mv2.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "5e229f7b-fd6c-47b9-a753-8688a5e4492d",
@@ -3044,7 +3428,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splash-house.jpg",
+        "alt": "Splash House Birmingham operator cover image",
+        "caption": "Shared operator image used across branches.",
+        "width": 930,
+        "height": 829,
+        "credit": "Splash House Birmingham",
+        "sourceUrl": "https://static.wixstatic.com/media/7a205f_e622247cf6734c05bafd7913b699b35c~mv2.jpg/v1/fit/w_2500,h_1330,al_c/7a205f_e622247cf6734c05bafd7913b699b35c~mv2.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "8a541feb-143e-4466-85a4-fbf4951e45f8",
@@ -3091,7 +3488,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-room-events-mobile-uk.png",
+        "alt": "Rage Room Events operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1027,
+        "height": 1330,
+        "credit": "Rage Room Events",
+        "sourceUrl": "https://static.wixstatic.com/media/f70cc7_ca466644cb034f6da22c84edfaad0cac~mv2.png/v1/fit/w_2500,h_1330,al_c/f70cc7_ca466644cb034f6da22c84edfaad0cac~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "93365b91-7967-4b4d-9bdf-cbcfdb61402d",
@@ -3141,7 +3551,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/a-event-hire-mobile-rage-room.png",
+        "alt": "A Event Hire Mobile Rage Room operator logo",
+        "caption": "Logo published by the operator.",
+        "width": 453,
+        "height": 430,
+        "credit": "A Event Hire Mobile Rage Room",
+        "sourceUrl": "https://www.aeventhire.co.uk/theme/Logo2@2x.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "280c7a29-d14f-4ce5-9cbb-7ac34bf4cf0b",
@@ -3191,7 +3614,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/king-of-the-castles-mobile-rage-room.png",
+        "alt": "King of the Castles Mobile Rage Room operator logo",
+        "caption": "Logo published by the operator.",
+        "width": 917,
+        "height": 386,
+        "credit": "King of the Castles Mobile Rage Room",
+        "sourceUrl": "https://www.king-of-the-castles.com/theme/king-of-the-castles-entertainments-logo@2x.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "5e8c7469-20cb-4170-a697-52ba56686dd5",
@@ -3223,7 +3659,7 @@
     "groupSizeMax": 6,
     "groupSizeNote": "The operator publishes a maximum of six players per lane and four lanes in total.",
     "sourceUrl": "https://justaxing.com/",
-    "image": "/images/venues/just-axing-swansea.jpg",
+    "image": "/images/venues/just-axing-swansea-official.webp",
     "verified": true,
     "googlePlaceId": null,
     "slug": "just-axing-swansea",
@@ -3236,7 +3672,20 @@
     "giftVouchers": null,
     "corporatePackages": null,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/just-axing-swansea-official.webp",
+        "alt": "Just Axing Swansea logo",
+        "caption": "Logo published by the operator.",
+        "width": 1022,
+        "height": 946,
+        "credit": "Just Axing Swansea",
+        "sourceUrl": "https://i0.wp.com/justaxing.com/wp-content/uploads/2022/02/edited-logo-orange-2.png?fit=1022%2C946&ssl=1",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "b92ef62f-0426-4f3b-9ce2-755b0e741232",
@@ -3287,7 +3736,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/axe-yard-prison-island-belfast.png",
+        "alt": "Axe Yard at Prison Island Belfast operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 1012,
+        "credit": "Axe Yard at Prison Island Belfast",
+        "sourceUrl": "https://prisonislandbelfast.com/wp-content/uploads/2024/03/Axe-overlay.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "cefc7fee-335b-41ae-990a-00fd16c669c4",
@@ -3335,7 +3797,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-mill-ni-portadown.jpg",
+        "alt": "The Mill NI operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1620,
+        "height": 1080,
+        "credit": "The Mill NI",
+        "sourceUrl": "https://themillni.com/wp-content/uploads/2026/04/The-mill-66.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "5ee9b69e-d817-455d-9459-d4e13e99e431",
@@ -3387,7 +3862,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-art-studio-glasgow.jpg",
+        "alt": "Splatter Art Studio Glasgow operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1271,
+        "height": 1800,
+        "credit": "Splatter Art Studio Glasgow",
+        "sourceUrl": "https://splatterartstudio.co.uk/wp-content/uploads/2026/05/Glasgow-Splatter-Art-Studio.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "a7dc4c3e-1eef-46ab-824c-fe09b1314ea6",
@@ -3439,7 +3927,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": false
+    "accessibility": false,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-art-studio-edinburgh.jpg",
+        "alt": "Splatter Art Studio Edinburgh operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1271,
+        "height": 1800,
+        "credit": "Splatter Art Studio Edinburgh",
+        "sourceUrl": "https://splatterartstudio.co.uk/wp-content/uploads/2026/05/Edinburgh-Splatter-Art-Studio.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "ad7793e5-a65e-4cf9-8034-0afe5aea1e38",
@@ -3491,7 +3992,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-art-studio-newcastle.jpg",
+        "alt": "Splatter Art Studio Newcastle operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1271,
+        "height": 1800,
+        "credit": "Splatter Art Studio Newcastle",
+        "sourceUrl": "https://splatterartstudio.co.uk/wp-content/uploads/2026/05/GLASGOW-STUDIO-1.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "61f3c315-134d-413e-af18-be7b946ec8b3",
@@ -3506,8 +4020,8 @@
       "lat": 51.376368,
       "lng": -2.35432
     },
-    "website": "https://splasherist.com/bath-1",
-    "bookingUrl": "https://splasherist.com/bath-1",
+    "website": "https://splasherist.com/locations/bath/",
+    "bookingUrl": "https://splasherist.com/book/?loc=12",
     "phone": "+44 1225 596094",
     "price": 35,
     "priceCurrency": "GBP",
@@ -3515,7 +4029,7 @@
     "priceNote": "Published standard Splasherist Experience price, plus booking fee.",
     "ageMin": 5,
     "minimumAgeNote": "Minimum age 5; participants under 16 must be accompanied by an adult.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       45,
       50
@@ -3523,7 +4037,7 @@
     "sessionDurationType": "published-session",
     "groupSizeMin": 1,
     "groupSizeMax": 26,
-    "sourceUrl": "https://splasherist.com/bath-1",
+    "sourceUrl": "https://splasherist.com/locations/bath/",
     "image": "/images/venues/splasherist.jpg",
     "verified": true,
     "googlePlaceId": null,
@@ -3540,7 +4054,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splasherist.jpg",
+        "alt": "Splasherist Bath operator cover image",
+        "caption": "Shared operator image used across branches.",
+        "width": 800,
+        "height": 600,
+        "credit": "Splasherist Bath",
+        "sourceUrl": "https://splasherist.com/wp-content/uploads/2026/06/book-rage-painting-800x600.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "2bfee817-cc95-475d-b5a5-d81c89d49548",
@@ -3555,8 +4082,8 @@
       "lat": 51.44353,
       "lng": -2.592023
     },
-    "website": "https://splasherist.com/bristol-1",
-    "bookingUrl": "https://splasherist.com/bristol-1",
+    "website": "https://splasherist.com/locations/bristol/",
+    "bookingUrl": "https://splasherist.com/book/?loc=13",
     "phone": "+44 7828 225087",
     "price": 35,
     "priceCurrency": "GBP",
@@ -3564,7 +4091,7 @@
     "priceNote": "Published standard Splasherist Experience price, plus booking fee.",
     "ageMin": 5,
     "minimumAgeNote": "Minimum age 5; participants under 16 must be accompanied by an adult.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       45,
       50
@@ -3572,7 +4099,7 @@
     "sessionDurationType": "published-session",
     "groupSizeMin": 1,
     "groupSizeMax": 26,
-    "sourceUrl": "https://splasherist.com/bristol-1",
+    "sourceUrl": "https://splasherist.com/locations/bristol/",
     "image": "/images/venues/splasherist.jpg",
     "verified": true,
     "googlePlaceId": null,
@@ -3589,7 +4116,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splasherist.jpg",
+        "alt": "Splasherist Bristol operator cover image",
+        "caption": "Shared operator image used across branches.",
+        "width": 800,
+        "height": 600,
+        "credit": "Splasherist Bristol",
+        "sourceUrl": "https://splasherist.com/wp-content/uploads/2026/06/book-rage-painting-800x600.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "250266b8-7bf4-4cd8-8046-376432cf83f9",
@@ -3604,8 +4144,8 @@
       "lat": 52.19116,
       "lng": -2.218632
     },
-    "website": "https://splasherist.com/worcester",
-    "bookingUrl": "https://splasherist.com/worcester",
+    "website": "https://splasherist.com/locations/worcester/",
+    "bookingUrl": "https://splasherist.com/book/?loc=14",
     "phone": "+44 7960 146764",
     "price": 35,
     "priceCurrency": "GBP",
@@ -3613,7 +4153,7 @@
     "priceNote": "Published standard Splasherist Experience price, plus booking fee.",
     "ageMin": 5,
     "minimumAgeNote": "Minimum age 5; participants under 16 must be accompanied by an adult.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       45,
       50
@@ -3621,7 +4161,7 @@
     "sessionDurationType": "published-session",
     "groupSizeMin": 1,
     "groupSizeMax": 15,
-    "sourceUrl": "https://splasherist.com/worcester",
+    "sourceUrl": "https://splasherist.com/locations/worcester/",
     "image": "/images/venues/splasherist.jpg",
     "verified": true,
     "googlePlaceId": null,
@@ -3638,7 +4178,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splasherist.jpg",
+        "alt": "Splasherist Worcester operator cover image",
+        "caption": "Shared operator image used across branches.",
+        "width": 800,
+        "height": 600,
+        "credit": "Splasherist Worcester",
+        "sourceUrl": "https://splasherist.com/wp-content/uploads/2026/06/book-rage-painting-800x600.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "86741a9e-b849-4997-bda9-309559b9a5ac",
@@ -3654,7 +4207,7 @@
       "lng": -1.8697
     },
     "website": "https://themadsplatter.co.uk/",
-    "bookingUrl": "https://themadsplatter.co.uk/",
+    "bookingUrl": "https://themadsplatter.co.uk/BookSession",
     "phone": "+44 7970 574009",
     "price": 25,
     "priceCurrency": "GBP",
@@ -3662,7 +4215,7 @@
     "priceNote": "Published Junior Artist price; teen and adult session prices are higher.",
     "ageMin": 4,
     "minimumAgeNote": "Junior sessions start at age 4; different teen and 16+ formats are published, and the studio is adults-only after 6pm.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       60,
       90
@@ -3670,9 +4223,9 @@
     "sessionDurationType": "published-session",
     "groupSizeMin": 1,
     "groupSizeMax": 10,
-    "sourceUrl": "https://themadsplatter.co.uk/",
+    "sourceUrl": "https://themadsplatter.co.uk/Home",
     "image": "/images/venues/the-mad-splatter-alcester.jpg",
-    "verified": false,
+    "verified": true,
     "googlePlaceId": null,
     "slug": "the-mad-splatter-alcester",
     "createdAt": "2026-08-20T10:06:00.000Z",
@@ -3689,7 +4242,20 @@
     "giftVouchers": null,
     "corporatePackages": null,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-mad-splatter-alcester.jpg",
+        "alt": "The Mad Splatter operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1024,
+        "height": 1024,
+        "credit": "The Mad Splatter",
+        "sourceUrl": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/user_68ec0b3944d258436e9e1c4c/1c9747b77_IMG_0928.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "00e43f84-db6c-4ea2-86e6-6f5b3fee9be3",
@@ -3741,7 +4307,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/escape-time-lichfield.jpg",
+        "alt": "Escape Time Lichfield operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 875,
+        "credit": "Escape Time Lichfield",
+        "sourceUrl": "https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/740c8ae9-233e-45e3-8aee-7d07dc09ea00/publicContain",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "b8c33ae1-c264-4d35-8c81-9018d0193657",
@@ -3757,12 +4336,12 @@
       "lng": -1.471234
     },
     "website": "https://www.offthecanvas.co.uk/splatter-room",
-    "bookingUrl": "https://www.sumupbookings.com/off-the-canvas",
+    "bookingUrl": "https://www.offthecanvas.co.uk/splatter-room",
     "phone": "+44 7889 887193",
-    "price": 11,
-    "priceCurrency": "GBP",
-    "priceUnit": "per-person",
-    "priceNote": "Published Splatter Room booking price.",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "priceNote": null,
     "ageMin": 2,
     "minimumAgeNote": "Minimum age 2; children under 7 must take part with a ticket-holding adult.",
     "lastVerified": "2026-08-20",
@@ -3791,7 +4370,20 @@
     "giftVouchers": null,
     "corporatePackages": null,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/off-the-canvas-sheffield.png",
+        "alt": "Off The Canvas Sheffield operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 939,
+        "credit": "Off The Canvas Sheffield",
+        "sourceUrl": "https://static.wixstatic.com/media/313305_ddf413f29c354f6387b7a8bfe188102b~mv2.png/v1/fit/w_2500,h_1330,al_c/313305_ddf413f29c354f6387b7a8bfe188102b~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "ff3df0d6-f93c-4572-95fc-120eb6d60c8f",
@@ -3844,7 +4436,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": false
+    "accessibility": false,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-studio-lancaster.png",
+        "alt": "Splatter Studio Lancaster operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 500,
+        "height": 500,
+        "credit": "Splatter Studio Lancaster",
+        "sourceUrl": "https://static.wixstatic.com/media/dafaf8_4fe2debf02da49fb8d34e736853a7275~mv2.png/v1/fit/w_2500,h_1330,al_c/dafaf8_4fe2debf02da49fb8d34e736853a7275~mv2.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "bd616b90-c582-4c29-9285-f9ec7894ad80",
@@ -3897,7 +4502,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-pottery-room-splatter-room-faversham.jpg",
+        "alt": "The Pottery Room Splatter Room operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 500,
+        "height": 500,
+        "credit": "The Pottery Room Splatter Room",
+        "sourceUrl": "https://static.wixstatic.com/media/6a6814_84dfd5032014487b8b5b36476c52240d~mv2.jpg/v1/fit/w_2500,h_1330,al_c/6a6814_84dfd5032014487b8b5b36476c52240d~mv2.jpg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "f6813e29-6720-4dc3-abe7-fd4e960b40c1",
@@ -3949,7 +4567,20 @@
     "giftVouchers": true,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": false
+    "accessibility": false,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-splatter-room-saffron-walden.png",
+        "alt": "The Splatter Room Saffron Walden operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1272,
+        "height": 1800,
+        "credit": "The Splatter Room Saffron Walden",
+        "sourceUrl": "https://effytheartist.com/cdn/shop/files/The_Paint_Nook_-_Brand_2.png?v=1748980038",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "e877db90-3a5d-4765-bcd6-9fb06c4873c2",
@@ -3998,7 +4629,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/rage-n-splatter-reading.jpg",
+        "alt": "Rage N Splatter Reading operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1536,
+        "height": 1024,
+        "credit": "Rage N Splatter Reading",
+        "sourceUrl": "https://img1.wsimg.com/isteam/ip/75a6ccd9-550a-4e57-a7f6-4d9499e7f286/d78a4f50-fc85-497c-8d3a-0a0e999f1bda.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "9dcbebd2-187f-4389-ae7a-a397ecf96ceb",
@@ -4014,15 +4658,15 @@
       "lng": -0.154352
     },
     "website": "https://seasidesplatter.co.uk/about",
-    "bookingUrl": "https://seasidesplatter.co.uk/about",
+    "bookingUrl": "https://seasidesplatter.co.uk/book",
     "phone": null,
     "price": 30,
     "priceCurrency": "GBP",
     "priceUnit": "per-person",
-    "priceNote": "Regular Splatter £30 per person; adults-only regular £35, neon £40. £20 Little Splatters is marked starting soon and is excluded.",
+    "priceNote": "Regular splatter is £30 per person, neon splatter is £40, and Little Splatters for ages 2–5 is £35.",
     "ageMin": null,
     "minimumAgeNote": "Check minimum age for the selected session; the advertised ages 2–4 Little Splatters format is marked starting soon.",
-    "lastVerified": "2026-08-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": [
       60
     ],
@@ -4043,7 +4687,21 @@
     "giftVouchers": true,
     "corporatePackages": null,
     "privateHire": true,
-    "accessibility": null
+    "accessibility": null,
+    "groupSizeNote": "Regular sessions take up to 12. Private hires can add up to four guests.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/seaside-splatter-brighton.png",
+        "alt": "Seaside Splatter operator logo",
+        "caption": "Logo published by the operator.",
+        "width": 1800,
+        "height": 1350,
+        "credit": "Seaside Splatter",
+        "sourceUrl": "https://seasidesplatter.co.uk/logo-wide.png",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "d94a5091-ea69-446f-a89c-d2d8a33be5da",
@@ -4097,7 +4755,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": false
+    "accessibility": false,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-studio-gravesend.png",
+        "alt": "Splatter Studio Gravesend operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 937,
+        "credit": "Splatter Studio Gravesend",
+        "sourceUrl": "https://b4502513.assetcdn.net/2.0/4502513/wp-content/uploads/2026/01/Splatter-Studio-Gravesend.png?lossy=0&strip=1&webp=1",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "78f3d1b3-14a3-4756-90cb-7fd8f9065313",
@@ -4129,7 +4800,7 @@
     "sessionDurationNote": "The one-hour booking includes introduction, protective gear and 40 minutes at the splatter station.",
     "groupSizeMin": 1,
     "groupSizeMax": null,
-    "sourceUrl": "https://splatter-central.sumupstore.com/",
+    "sourceUrl": "https://splatter-central.sumupstore.com/page/faqs",
     "image": "/images/venues/splatter-central-sheffield.jpg",
     "verified": false,
     "googlePlaceId": null,
@@ -4148,7 +4819,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": null,
-    "accessibility": null
+    "accessibility": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splatter-central-sheffield.jpg",
+        "alt": "Splatter Central Sheffield operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 1350,
+        "credit": "Splatter Central Sheffield",
+        "sourceUrl": "https://cdn.sumup.store/shops/07701286/settings/th2048/18a6104e-d8b9-4c04-ad9d-6df0386f47cc.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "7a2cecbe-b071-4e12-8e3b-32528a42cf69",
@@ -4199,7 +4883,20 @@
     "giftVouchers": null,
     "corporatePackages": true,
     "privateHire": true,
-    "accessibility": true
+    "accessibility": true,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/boom-lab-london.jpg",
+        "alt": "Boom Lab London operator cover image",
+        "caption": "Cover image published by the operator.",
+        "width": 1800,
+        "height": 1200,
+        "credit": "Boom Lab London",
+        "sourceUrl": "https://boomlabexperience.com/_astro/img1galer_utbcsb_bjehc.jpeg",
+        "authorised": false
+      }
+    ]
   },
   {
     "id": "28e2d741-60a1-47e7-8677-3beb6d2f4d99",
@@ -4373,7 +5070,7 @@
     "sessionDurationNote": "Package smash times as listed on the official rage-room page.",
     "groupSizeMin": 1,
     "groupSizeMax": 4,
-    "sourceUrl": "https://wearemaxesive.co.uk/rage-room-2/",
+    "sourceUrl": "https://wannabook.online/booking/maxesive",
     "media": [
       {
         "type": "image",
@@ -4470,7 +5167,7 @@
     "id": "187daa74-fc6a-4a24-a929-74a8592f9c9d",
     "googlePlaceId": null,
     "verified": true,
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-27",
     "createdAt": "2026-10-02T10:00:00.000Z",
     "walkInsAccepted": null,
     "giftVouchers": null,
@@ -4492,12 +5189,12 @@
       "lat": 52.4019185,
       "lng": -1.4869435
     },
-    "website": "https://square.site/book/LQJSWGPMW2X61/smash-therapy-coventry",
+    "website": "https://book.squareup.com/appointments/aucwzv7ql42a61/location/LQJSWGPMW2X61",
     "bookingUrl": "https://book.squareup.com/appointments/aucwzv7ql42a61/location/LQJSWGPMW2X61",
     "phone": "07581 377416",
     "price": 35,
-    "priceUnit": "per-person",
-    "priceNote": "Rage for 1 is £35 and Rage for 2 is £60, with packages up to eight people. Rage and UV paint combo is £55 for one or £50 per person for two or more.",
+    "priceUnit": "per-room",
+    "priceNote": "A 30-minute solo rage booking is £35 and a pair costs £60. UV paint is sold separately or as part of a one-hour combination.",
     "ageMin": null,
     "minimumAgeNote": null,
     "openingHours": [
@@ -5249,14 +5946,14 @@
     "website": "https://www.splashartrepublic.co.uk/nottingham/",
     "bookingUrl": "https://www.splashartrepublic.co.uk/nottingham/pages/nottingham-home-booking/",
     "phone": "0115 686 0209",
-    "price": null,
-    "priceNote": null,
-    "ageMin": null,
+    "price": 25,
+    "priceNote": "Published starting price for the branch’s paint-splatter activity.",
+    "ageMin": 4,
     "openingHours": null,
-    "lastVerified": "2026-10-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeMin": 1,
+    "groupSizeMax": 14,
     "features": [],
     "media": [
       {
@@ -5294,8 +5991,8 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
@@ -5317,14 +6014,14 @@
     "website": "https://www.splashartrepublic.co.uk/birmingham/",
     "bookingUrl": "https://www.splashartrepublic.co.uk/birmingham/pages/birmingham-home-booking/",
     "phone": "0121 822 0595",
-    "price": null,
-    "priceNote": null,
-    "ageMin": null,
+    "price": 25,
+    "priceNote": "Published starting price for the branch’s paint-splatter activity.",
+    "ageMin": 4,
     "openingHours": null,
-    "lastVerified": "2026-10-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeMin": 1,
+    "groupSizeMax": 15,
     "features": [],
     "media": [
       {
@@ -5362,8 +6059,8 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
@@ -5385,14 +6082,14 @@
     "website": "https://www.splashartrepublic.co.uk/sheffield/",
     "bookingUrl": "https://www.splashartrepublic.co.uk/sheffield/pages/sheffield-booking-home/",
     "phone": "0114 483 0385",
-    "price": null,
-    "priceNote": null,
-    "ageMin": null,
+    "price": 35,
+    "priceNote": "Published starting price for the branch’s paint-splatter activity.",
+    "ageMin": 4,
     "openingHours": null,
-    "lastVerified": "2026-10-20",
+    "lastVerified": "2026-11-27",
     "sessionLengths": null,
-    "groupSizeMin": null,
-    "groupSizeMax": null,
+    "groupSizeMin": 1,
+    "groupSizeMax": 16,
     "features": [],
     "media": [
       {
@@ -5430,8 +6127,8 @@
     "accessibility": null,
     "rating": null,
     "reviewCount": null,
-    "priceCurrency": null,
-    "priceUnit": null,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
     "minimumAgeNote": null,
     "sessionDurationType": null,
     "sessionDurationNote": null,
@@ -7768,5 +8465,510 @@
     "groupSizeNote": "Lane limits and minimum booking charges vary by session; check the branch booking page.",
     "streetAddress": "1, Charter Place",
     "locationType": "fixed-venue"
+  },
+  {
+    "id": "5cb78f4a-036b-579a-8c77-4aa917eaf285",
+    "name": "Kedi Studio Camden",
+    "description": "Camden paint studio with one-hour standard and UV splatter sessions. Each booking includes paint, protective equipment and a take-home canvas.",
+    "locationType": "fixed-venue",
+    "streetAddress": "4B Prowse Place",
+    "city": "London",
+    "region": "London",
+    "postcode": "NW1 9PH",
+    "location": {
+      "lat": 51.541913,
+      "lng": -0.140084
+    },
+    "website": "https://kedistudio.co.uk/camden/",
+    "bookingUrl": "https://kedistudio.co.uk/camden/book/",
+    "phone": null,
+    "ageMin": null,
+    "minimumAgeNote": null,
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      60
+    ],
+    "sessionDurationType": "published-session",
+    "groupSizeMin": null,
+    "groupSizeMax": null,
+    "groupSizeNote": null,
+    "activities": [
+      "paint-splatter"
+    ],
+    "occasions": [
+      "birthdays",
+      "families",
+      "corporate-team-building"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": true,
+    "sourceUrl": "https://kedistudio.co.uk/camden/",
+    "image": "/images/venues/kedi-studio-camden-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "kedi-studio-camden",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": 35,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
+    "priceNote": "Standard splatter painting is £35 for an under-16s ticket or £38 for an adult. Shared canvases and UV sessions have separate prices.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/kedi-studio-camden-official.webp",
+        "alt": "Kedi Studio logo",
+        "caption": "Shared operator logo published on the Camden studio page.",
+        "width": 917,
+        "height": 300,
+        "credit": "Kedi Studio Camden",
+        "sourceUrl": "https://kedistudio.co.uk/wp-content/themes/kedi-studios/assets/images/logo/logo-horizontal.png?v=1795266867",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "9b61d79a-606e-5da0-9ae6-8eefa566ae62",
+    "name": "SplatLab Bournemouth",
+    "description": "Bournemouth paint-splatter studio in the basement at Garm Depot, offering standard and UV glow sessions. Protective clothing, paint and a take-home canvas are included.",
+    "locationType": "fixed-venue",
+    "streetAddress": "Basement Studio 1, Garm Depot, 7 The Arcade",
+    "city": "Bournemouth",
+    "region": "Dorset",
+    "postcode": "BH1 2AF",
+    "location": {
+      "lat": 50.720053,
+      "lng": -1.877123
+    },
+    "website": "https://www.splatlab.co.uk/locations",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule/99062f31",
+    "phone": "+44 7795 482318",
+    "ageMin": 5,
+    "minimumAgeNote": "Under-16s must be accompanied by a participating adult. Age 5 applies to public standard sessions.",
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      60
+    ],
+    "sessionDurationType": "activity-time",
+    "groupSizeMin": 1,
+    "groupSizeMax": 8,
+    "groupSizeNote": "Public sessions take up to eight guests. Ask the studio about larger private bookings.",
+    "activities": [
+      "paint-splatter"
+    ],
+    "occasions": [
+      "birthdays",
+      "families",
+      "hen-parties",
+      "stag-parties",
+      "corporate-team-building"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": null,
+    "privateHire": true,
+    "sourceUrl": "https://www.splatlab.co.uk/book-now",
+    "image": "/images/venues/splat-lab-bournemouth-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "splat-lab-bournemouth",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": 29.95,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
+    "priceNote": "Standard sessions are £29.95 per person and UV Glow sessions are £39.95.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/splat-lab-bournemouth-official.webp",
+        "alt": "Group in protective clothing in the SplatLab studio",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 900,
+        "credit": "SplatLab Bournemouth",
+        "sourceUrl": "https://images.squarespace-cdn.com/content/v1/6914e8b11807b50d0392ae1b/e1f8c9e5-4515-43d8-a031-e12fa5514d5f/PXL_20260620_101803593.jpg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "d16bdd52-9959-559b-b08a-e599181c6c58",
+    "name": "The Hilt",
+    "description": "Indoor York axe-throwing venue on Goodramgate with coached sessions, group tournaments and trick shots. The separate interactive games option lets small groups book their own lane.",
+    "locationType": "fixed-venue",
+    "streetAddress": "57B Goodramgate",
+    "city": "York",
+    "region": "North Yorkshire",
+    "postcode": "YO1 7LS",
+    "location": {
+      "lat": 53.961241,
+      "lng": -1.079616
+    },
+    "website": "https://www.thehilt.co.uk/",
+    "bookingUrl": "https://www.thehilt.co.uk/booknow",
+    "phone": "+44 1904 849596",
+    "ageMin": 13,
+    "minimumAgeNote": "Under-18s must be supervised by a parent or guardian.",
+    "openingHours": [
+      "Monday-Tuesday: 12:30-17:45",
+      "Wednesday-Friday: 14:00-19:00",
+      "Saturday: 11:30-19:00",
+      "Sunday: 11:30-16:30"
+    ],
+    "lastVerified": "2026-11-27",
+    "sessionLengths": null,
+    "sessionDurationType": null,
+    "groupSizeMin": null,
+    "groupSizeMax": null,
+    "groupSizeNote": null,
+    "activities": [
+      "axe-throwing"
+    ],
+    "occasions": [
+      "hen-parties",
+      "stag-parties",
+      "corporate-team-building"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": true,
+    "sourceUrl": "https://www.thehilt.co.uk/how-to-play",
+    "image": "/images/venues/the-hilt-york-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "the-hilt-york",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "priceNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-hilt-york-official.webp",
+        "alt": "Coached axe throwing at The Hilt",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1382,
+        "credit": "The Hilt",
+        "sourceUrl": "https://static.wixstatic.com/media/8009f1_c5bbf4878c1e488fb414d300eb36be1e~mv2.jpg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "5807be70-20b3-50c3-b82e-528837843805",
+    "name": "The Axe Factor",
+    "description": "Shrewsbury axe-throwing venue in the Darwin Shopping Centre. Private lanes use digital targets and offer coached sessions of 45, 60 or 75 minutes.",
+    "locationType": "fixed-venue",
+    "streetAddress": "Unit 33, Middle Level, Darwin Shopping Centre",
+    "city": "Shrewsbury",
+    "region": "Shropshire",
+    "postcode": "SY1 1BW",
+    "location": {
+      "lat": 52.709613,
+      "lng": -2.752576
+    },
+    "website": "https://theaxefactor.co.uk/",
+    "bookingUrl": "https://www.bookaxefactor.online/",
+    "phone": "+44 1743 630164",
+    "ageMin": 14,
+    "minimumAgeNote": null,
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      45,
+      60,
+      75
+    ],
+    "sessionDurationType": "published-session",
+    "groupSizeMin": 2,
+    "groupSizeMax": 8,
+    "groupSizeNote": "Standard lane bookings are for 2–8. Larger groups can enquire about multi-lane bookings.",
+    "activities": [
+      "axe-throwing"
+    ],
+    "occasions": [
+      "corporate-team-building"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": true,
+    "sourceUrl": "https://theaxefactor.co.uk/axe-throwing",
+    "image": "/images/venues/the-axe-factor-shrewsbury-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "the-axe-factor-shrewsbury",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "priceNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/the-axe-factor-shrewsbury-official.webp",
+        "alt": "A guest throwing at a digital target at The Axe Factor",
+        "caption": "Cover image published by the operator.",
+        "width": 1370,
+        "height": 870,
+        "credit": "The Axe Factor",
+        "sourceUrl": "https://theaxefactor.co.uk/wp-content/uploads/2024/11/4Y6A5555-e1730828353997.jpg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "d7e70ec9-8533-5f5c-a77f-ba597742c4a5",
+    "name": "LumberJaxs Tamworth",
+    "description": "LumberJaxs’ original indoor axe-throwing venue in Fazeley has two lanes. The 90-minute social throw combines coaching with games, and the venue also runs regular leagues.",
+    "locationType": "fixed-venue",
+    "streetAddress": "25A Tolsons Enterprise Park, Wrighton Grove, Fazeley",
+    "city": "Tamworth",
+    "region": "Staffordshire",
+    "postcode": "B78 3QD",
+    "location": {
+      "lat": 52.61396,
+      "lng": -1.702341
+    },
+    "website": "https://www.lumberjaxs.co.uk/about-3",
+    "bookingUrl": "https://lumberjaxs.checkfront.co.uk/reserve/",
+    "phone": "+44 1827 767798",
+    "ageMin": 11,
+    "minimumAgeNote": "Participants aged 11–17 must be accompanied by an adult.",
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      90
+    ],
+    "sessionDurationType": "published-session",
+    "groupSizeMin": null,
+    "groupSizeMax": 20,
+    "groupSizeNote": null,
+    "activities": [
+      "axe-throwing"
+    ],
+    "occasions": [],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": null,
+    "sourceUrl": "https://www.lumberjaxs.co.uk/",
+    "image": "/images/venues/lumberjaxs-tamworth-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "lumberjaxs-tamworth",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": 17.5,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
+    "priceNote": "A 90-minute social throw is £17.50 per person on weekdays and £20 at weekends.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/lumberjaxs-tamworth-official.webp",
+        "alt": "Group photo published by LumberJaxs",
+        "caption": "Activity photograph published on the operator’s website.",
+        "width": 1600,
+        "height": 1382,
+        "credit": "LumberJaxs Tamworth",
+        "sourceUrl": "https://static.wixstatic.com/media/01f2e3_d0d476d41f4a42eca236eb3c272bcfb1~mv2.jpg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "45ee41ba-1ee3-555f-bf5f-b5e77408ff65",
+    "name": "LumberJaxs Nuneaton",
+    "description": "LumberJaxs offers indoor axe throwing at its Nuneaton venue in the Attleborough Fields Industrial Estate. The three-lane site runs coached social sessions and separate archery tasters.",
+    "locationType": "fixed-venue",
+    "streetAddress": "Unit 2, Davies Court, Hammond Close, Attleborough Fields Industrial Estate",
+    "city": "Nuneaton",
+    "region": "Warwickshire",
+    "postcode": "CV11 6RY",
+    "location": {
+      "lat": 52.518612,
+      "lng": -1.450638
+    },
+    "website": "https://www.lumberjaxs.co.uk/about-3",
+    "bookingUrl": "https://lumberjaxs-second.checkfront.co.uk/reserve/",
+    "phone": "+44 1827 767798",
+    "ageMin": 11,
+    "minimumAgeNote": "Participants aged 11–17 must be accompanied by an adult.",
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      90
+    ],
+    "sessionDurationType": "published-session",
+    "groupSizeMin": null,
+    "groupSizeMax": 30,
+    "groupSizeNote": null,
+    "activities": [
+      "axe-throwing",
+      "archery"
+    ],
+    "occasions": [],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": null,
+    "sourceUrl": "https://www.lumberjaxs.co.uk/",
+    "image": "/images/venues/lumberjaxs-nuneaton-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "lumberjaxs-nuneaton",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": 17.5,
+    "priceCurrency": "GBP",
+    "priceUnit": "per-person",
+    "priceNote": "A 90-minute social throw is £17.50 per person on weekdays and £20 at weekends.",
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/lumberjaxs-nuneaton-official.webp",
+        "alt": "Group photo published by LumberJaxs",
+        "caption": "Activity photograph published on the operator’s website.",
+        "width": 1600,
+        "height": 1208,
+        "credit": "LumberJaxs Nuneaton",
+        "sourceUrl": "https://static.wixstatic.com/media/01f2e3_8f8079279c2441b2a26f7ca96fee356c~mv2.jpg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "b54fda61-da09-5901-b2db-b41dfaed60d5",
+    "name": "Axed Nottingham",
+    "description": "Indoor Nottingham axe throwing on the second floor of The Cornerhouse. Book an interactive lane online, join the weekly social or ask the venue about a larger group package.",
+    "locationType": "fixed-venue",
+    "streetAddress": "Second floor, The Cornerhouse, Burton Street",
+    "city": "Nottingham",
+    "region": "Nottinghamshire",
+    "postcode": "NG1 4DB",
+    "location": {
+      "lat": 52.955735,
+      "lng": -1.150526
+    },
+    "website": "https://axednottingham.co.uk/",
+    "bookingUrl": "https://ecom.roller.app/axednottingham/booknow/en/home",
+    "phone": "+44 7572 364890",
+    "ageMin": null,
+    "minimumAgeNote": "The venue recommends age 10+ and requires under-18s to attend with a responsible adult.",
+    "openingHours": [
+      "Monday-Thursday: 13:00-20:30",
+      "Friday: 13:00-23:00",
+      "Saturday: 10:00-23:00",
+      "Sunday: 11:00-20:00"
+    ],
+    "lastVerified": "2026-11-27",
+    "sessionLengths": null,
+    "sessionDurationType": null,
+    "groupSizeMin": null,
+    "groupSizeMax": 12,
+    "groupSizeNote": "Groups of up to 12 can book online. Larger groups can contact the venue.",
+    "activities": [
+      "axe-throwing"
+    ],
+    "occasions": [
+      "corporate-team-building"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": true,
+    "privateHire": null,
+    "sourceUrl": "https://axednottingham.co.uk/faqs",
+    "image": "/images/venues/axed-nottingham-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "axed-nottingham",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "priceNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/axed-nottingham-official.webp",
+        "alt": "Guests at Axed Nottingham",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1068,
+        "credit": "Axed Nottingham",
+        "sourceUrl": "https://images.squarespace-cdn.com/content/6a2d6473078b955271e2c454/bf0acc02-7952-4b07-a78a-c23c93ea8557/axed-125.jpg?format=2500w&content-type=image%2Fjpeg",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "eb1bf20b-8362-5624-abbe-4298e214eecb",
+    "name": "Asgard Axe Hall",
+    "description": "Stockton-on-Tees axe-throwing hall with social tickets, exclusive lanes and private group hire. The 90-minute throwing sessions start with a briefing and are open to ages eight and up.",
+    "locationType": "fixed-venue",
+    "streetAddress": "85 Portrack Lane",
+    "city": "Stockton-on-Tees",
+    "region": "County Durham",
+    "postcode": "TS18 2LR",
+    "location": {
+      "lat": 54.570835,
+      "lng": -1.299217
+    },
+    "website": "https://asgardaxehall.co.uk/",
+    "bookingUrl": "https://asgardaxehall.co.uk/book-now/",
+    "phone": "+44 1642 040412",
+    "ageMin": 8,
+    "minimumAgeNote": "A parent or guardian must supervise under-18s.",
+    "openingHours": null,
+    "lastVerified": "2026-11-27",
+    "sessionLengths": [
+      90
+    ],
+    "sessionDurationType": "published-session",
+    "groupSizeMin": null,
+    "groupSizeMax": null,
+    "groupSizeNote": null,
+    "activities": [
+      "axe-throwing"
+    ],
+    "occasions": [
+      "birthdays",
+      "date-nights",
+      "families",
+      "hen-parties",
+      "stag-parties"
+    ],
+    "features": null,
+    "onlineBooking": true,
+    "giftVouchers": null,
+    "privateHire": true,
+    "sourceUrl": "https://asgardaxehall.co.uk/book-now/",
+    "image": "/images/venues/asgard-axe-hall-stockton-on-tees-official.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "asgard-axe-hall-stockton-on-tees",
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "priceNote": null,
+    "media": [
+      {
+        "type": "image",
+        "url": "/images/venues/asgard-axe-hall-stockton-on-tees-official.webp",
+        "alt": "Targets inside Asgard Axe Hall",
+        "caption": "Cover image published by the operator.",
+        "width": 1600,
+        "height": 1600,
+        "credit": "Asgard Axe Hall",
+        "sourceUrl": "https://asgardaxehall.co.uk/wp-content/uploads/14.png",
+        "authorised": false
+      }
+    ]
   }
 ]

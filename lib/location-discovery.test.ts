@@ -27,6 +27,7 @@ describe("location discovery qualification", () => {
       "/activities/axe-throwing/london",
       "/activities/paint-splatter/birmingham",
       "/activities/paint-splatter/london",
+      "/activities/rage-rooms/birmingham",
       "/activities/rage-rooms/london",
       "/occasions/birthdays/birmingham",
       "/occasions/birthdays/edinburgh",
@@ -69,6 +70,7 @@ describe("location discovery qualification", () => {
     expect(page?.qualification).toBe("strong")
     expect(page?.listings.map((listing) => listing.name).sort()).toEqual([
       "Kedi Studio",
+      "Kedi Studio Camden",
       "Rage Cage UK",
       "Rage Remedies",
       "Splash House London",
@@ -84,7 +86,7 @@ describe("location discovery qualification", () => {
       listings,
     })
     expect(page?.qualification).toBe("strong")
-    expect(page?.listings).toHaveLength(3)
+    expect(page?.listings).toHaveLength(4)
     expect(new Set(page?.listings.map((listing) => listing.city))).toEqual(
       new Set(["Birmingham"])
     )
@@ -99,6 +101,7 @@ describe("location discovery qualification", () => {
     })
     expect(page?.qualification).toBe("strong")
     expect(page?.listings.map((listing) => listing.name).sort()).toEqual([
+      "All The Rage",
       "BOOM Battle Bar Birmingham Broad Street",
       "ChromaticAF",
       "Rage Room Birmingham",
@@ -200,6 +203,10 @@ describe("location discovery routes and metadata", () => {
       {
         slug: "paint-splatter",
         location: "london"
+      },
+      {
+        slug: "rage-rooms",
+        location: "birmingham"
       },
       {
         slug: "rage-rooms",
@@ -338,7 +345,7 @@ describe("location discovery routes and metadata", () => {
     expect(occasion.alternates).toEqual({
       canonical: "/occasions/birthdays/birmingham",
     })
-    expect(occasion.description).toContain("5 verified venues")
+    expect(occasion.description).toContain("6 verified venues")
   })
 
   it("generates the four-level breadcrumb trail", () => {
@@ -363,7 +370,7 @@ describe("location discovery routes and metadata", () => {
       locationSlug: "birmingham",
       listings,
     })!
-    expect(getLocationDiscoveryDescription(page)).toContain("3 verified venues")
+    expect(getLocationDiscoveryDescription(page)).toContain("4 verified venues")
     expect(
       getLocationDiscoveryDescription({ ...page, listings: page.listings.slice(0, 1) })
     ).toContain("1 verified venue offering paint splatter in Birmingham")
@@ -371,7 +378,7 @@ describe("location discovery routes and metadata", () => {
 
   it("adds exactly eligible discovery URLs to the sitemap", async () => {
     const urls = new Set((await sitemap()).map((entry) => entry.url))
-    expect(urls.has("https://www.rageroomdirectory.co.uk/activities/rage-rooms/birmingham")).toBe(false)
+    expect(urls.has("https://www.rageroomdirectory.co.uk/activities/rage-rooms/birmingham")).toBe(true)
     expect(urls.has("https://www.rageroomdirectory.co.uk/activities/rage-rooms/london")).toBe(true)
     expect(urls.has("https://www.rageroomdirectory.co.uk/occasions/birthdays/birmingham")).toBe(true)
     expect(urls.has("https://www.rageroomdirectory.co.uk/occasions/hen-parties/london")).toBe(true)

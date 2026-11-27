@@ -10,7 +10,7 @@ const stats = buildInsightsStats(listingsData as Listing[])
 describe("directory insight callouts", () => {
   it("explains London city-field counts without contradicting directory routing", () => {
     const callout = getCityDirectoryInsight(stats, "london", "London")
-    expect(callout.statement).toContain("11 fixed-location venues with London as their city")
+    expect(callout.statement).toContain("12 fixed-location venues with London as their city")
     expect(callout.statement).toMatch(/nearby or canonical region matches/)
     expect(callout.href).toBe("/insights/rage-rooms-by-city")
   })
@@ -52,7 +52,7 @@ describe("flagship report copy", () => {
     expect(answers.howManyRageRooms).toContain(`dataset of ${stats.verifiedListings}`)
     expect(answers.howMuch).toContain("£7")
     expect(answers.howMuch).toContain("£45")
-    expect(answers.howMuch).toContain("average of £21")
+    expect(answers.howMuch).toContain("average of £22")
     expect(answers.topCity).toContain("London")
     expect(answers.publishedPrices).toContain(`${stats.pricing.usable} of ${stats.verifiedListings}`)
     expect(answers.citation("https://www.rageroomdirectory.co.uk/uk-rage-room-report-2026")).toContain(

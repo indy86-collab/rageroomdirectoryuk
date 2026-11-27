@@ -335,26 +335,27 @@ describe("insights statistics against the current listings dataset", () => {
   const stats = buildInsightsStats(listings)
   const verified = listings.filter((item) => item.verified === true)
   const fixed = verified.filter((item) => item.locationType !== "mobile-service")
+  const priced = verified.filter((item) => typeof item.price === "number" && item.priceUnit != null)
 
   it("recalculates headline counts independently from the repository dataset", () => {
     expect(stats.analysedListings).toBe(listings.length)
     expect(stats.verifiedListings).toBe(verified.length)
-    expect(stats.verifiedListings).toBe(118)
-    expect(stats.rageRooms).toBe(47)
-    expect(stats.axeThrowing).toBe(57)
-    expect(stats.paintSplatter).toBe(42)
+    expect(stats.verifiedListings).toBe(128)
+    expect(stats.rageRooms).toBe(48)
+    expect(stats.axeThrowing).toBe(65)
+    expect(stats.paintSplatter).toBe(45)
     expect(stats.carSmash).toBe(3)
     expect(stats.mobileRageRooms).toBe(5)
-    expect(stats.citiesRepresented).toBe(71)
+    expect(stats.citiesRepresented).toBe(77)
     expect(stats.regionsRepresented).toBe(50)
-    expect(stats.birthdayVenues).toBe(90)
-    expect(stats.corporateVenues).toBe(86)
-    expect(stats.stagVenues).toBe(72)
-    expect(stats.henVenues).toBe(75)
-    expect(stats.stagOrHenVenues).toBe(75)
-    expect(stats.pricing.usable).toBe(81)
-    expect(stats.pricing.unavailable).toBe(37)
-    expect(stats.lastUpdated.startsWith("2026-10-20")).toBe(true)
+    expect(stats.birthdayVenues).toBe(94)
+    expect(stats.corporateVenues).toBe(92)
+    expect(stats.stagVenues).toBe(76)
+    expect(stats.henVenues).toBe(79)
+    expect(stats.stagOrHenVenues).toBe(79)
+    expect(stats.pricing.usable).toBe(priced.length)
+    expect(stats.pricing.unavailable).toBe(verified.length - priced.length)
+    expect(stats.lastUpdated.startsWith("2026-11-27")).toBe(true)
   })
 
   it("keeps unknown prices distinct from zero and does not average mixed units", () => {
@@ -368,22 +369,22 @@ describe("insights statistics against the current listings dataset", () => {
       ).length
     )
     expect(stats.pricing.byUnit.find((row) => row.unit === "per-person")).toMatchObject({
-      count: 64,
+      count: priced.filter((item) => item.priceUnit === "per-person").length,
       minimum: 7,
       maximum: 45,
-      average: 21
+      average: 22
     })
     expect(stats.pricing.byUnit.find((row) => row.unit === "per-room")).toMatchObject({
-      count: 10,
-      minimum: 30,
-      maximum: 75,
-      average: 48
+      count: 17,
+      minimum: 25,
+      maximum: 80,
+      average: 47
     })
     expect(stats.pricing.byUnit.find((row) => row.unit === "per-group")).toMatchObject({
-      count: 7,
+      count: 8,
       minimum: 26,
       maximum: 60,
-      average: 44
+      average: 43
     })
   })
 
@@ -399,18 +400,18 @@ describe("insights statistics against the current listings dataset", () => {
   it("ranks cities from recorded city fields on fixed venues only", () => {
     expect(stats.topCities[0]).toMatchObject({
       label: "London",
-      count: 11,
+      count: 12,
       href: "/city/london"
     })
     expect(stats.topCities[1]).toMatchObject({
       label: "Birmingham",
-      count: 6,
+      count: 7,
       href: "/city/birmingham"
     })
     expect(stats.allCities.find((row) => /uk-wide/i.test(row.label))).toBeUndefined()
     expect(stats.topRegions[0]).toMatchObject({
       label: "London",
-      count: 12,
+      count: 13,
       href: "/region/london"
     })
 
@@ -420,9 +421,9 @@ describe("insights statistics against the current listings dataset", () => {
       listingMatchesCanonicalCity(item, getCanonicalCityLocation("London"))
     ).length
 
-    expect(londonCityField).toBe(11)
-    expect(londonRegionField).toBe(12)
-    expect(londonCanonical).toBe(13)
+    expect(londonCityField).toBe(12)
+    expect(londonRegionField).toBe(13)
+    expect(londonCanonical).toBe(14)
     expect(stats.allCities.find((row) => row.key === "london")?.count).toBe(londonCityField)
     expect(stats.allRegions.find((row) => row.key === "london")?.count).toBe(londonRegionField)
     expect(londonCanonical).not.toBe(londonCityField)

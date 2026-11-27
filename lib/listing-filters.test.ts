@@ -25,13 +25,13 @@ function run(overrides: Partial<ListingFilterState> = {}) {
 
 describe("listing discovery filters", () => {
   it("returns the complete inventory after reset", () => {
-    expect(run()).toHaveLength(127)
+    expect(run()).toHaveLength(listings.length)
   })
 
   it("uses AND semantics for combined activities", () => {
     const axe = run({ activities: ["axe-throwing"] })
     const rageAndAxe = run({ activities: ["rage-room", "axe-throwing"] })
-    expect(axe).toHaveLength(63)
+    expect(axe).toHaveLength(65)
     expect(rageAndAxe).toHaveLength(14)
     expect(axe.some((listing) => listing.slug === "just-axing-swansea")).toBe(true)
     expect(rageAndAxe.some((listing) => listing.slug === "just-axing-swansea")).toBe(false)
@@ -60,7 +60,7 @@ describe("listing discovery filters", () => {
       activities: ["rage-room", "axe-throwing", "paint-splatter"],
     })
 
-    expect(paint).toHaveLength(45)
+    expect(paint).toHaveLength(47)
     expect(rageAndPaint).toHaveLength(18)
     expect(axeAndPaint.map((listing) => listing.slug)).toEqual([
       "down-range-rage-room-gosport",

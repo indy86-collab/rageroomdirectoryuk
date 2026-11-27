@@ -6,13 +6,19 @@ import { getAuthorisedListingImage, getListingDisplayImage } from "@/lib/listing
 import type { Listing } from "@/types/listing"
 
 describe("listing cover images", () => {
-  it("gives every listing a cover image", () => {
-    const imageLessSlugs = listingsData
-      .filter((listing) => !listing.image)
+  it("records operator provenance for published listing covers", () => {
+    const coversWithoutSource = (listingsData as Listing[])
+      .filter((listing) => listing.image)
+      .filter((listing) => !listing.media?.some((media) =>
+        media.type === "image" &&
+        media.url === listing.image &&
+        media.sourceUrl?.startsWith("https://") &&
+        media.credit &&
+        media.alt
+      ))
       .map((listing) => listing.slug)
-      .sort()
 
-    expect(imageLessSlugs).toEqual([])
+    expect(coversWithoutSource).toEqual([])
   })
 
   it("has a public file for every local listing cover", () => {
@@ -31,6 +37,7 @@ describe("listing cover images", () => {
 
     expect(getAuthorisedListingImage(listing)).toBeNull()
     expect(getListingDisplayImage(listing)).toBe(listing.image)
+    expect(getListingDisplayImage({ ...listing, image: null })).toBeNull()
   })
 
   it("prefers an authorised media image over the legacy cover", () => {
