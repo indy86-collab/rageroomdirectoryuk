@@ -294,6 +294,10 @@ export default async function CityPage({ params }: CityPageProps) {
           </div>
         )}
 
+        {hasRageRoom && DISPLAY_AD_PROVIDER === "adsense" && isAdEligiblePath(`/city/${params.slug}`) && (
+          <InArticleAd />
+        )}
+
         {!isEmpty && (
           <CityPriceComparison
             listings={hasNearbyOnly ? nearby : inCity}
@@ -384,10 +388,6 @@ export default async function CityPage({ params }: CityPageProps) {
                 </p>
               </div>
             </div>
-
-            {hasRageRoom && DISPLAY_AD_PROVIDER === "adsense" && isAdEligiblePath(`/city/${params.slug}`) && (
-              <InArticleAd />
-            )}
 
             <div className="mt-8 mb-6 space-y-4">
               {hasRageRoom && <ListingLeadCapture

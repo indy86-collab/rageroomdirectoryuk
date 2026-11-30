@@ -88,10 +88,10 @@ export default function InArticleAd() {
   return (
     <aside
       className="my-10 border-y border-zinc-800/80 bg-transparent py-6"
-      aria-label="Advertisement"
+      aria-label="Advertisements"
     >
       <p className="mb-3 text-center text-[10px] font-semibold uppercase tracking-[0.22em] text-zinc-500">
-        Advertisement
+        Advertisements
       </p>
       <Script
         id="adsense-manual"
