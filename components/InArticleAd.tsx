@@ -94,7 +94,7 @@ export default function InArticleAd() {
         Advertisements
       </p>
       <Script
-        id="adsense-manual"
+        id="adsense"
         async
         src={ADSENSE_SCRIPT_SRC}
         crossOrigin="anonymous"

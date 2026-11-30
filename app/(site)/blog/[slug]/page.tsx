@@ -4,6 +4,7 @@ import Link from "next/link"
 import { getBlogPost, getAllBlogPosts } from "@/lib/blog-posts"
 import { getBlogGuideCanonical } from "@/lib/blog-guide-canonicals"
 import Breadcrumbs from "@/components/Breadcrumbs"
+import AutoAds from "@/components/AutoAds"
 import InArticleAd from "@/components/InArticleAd"
 import Script from "next/script"
 import { absoluteUrl, getSiteUrl } from "@/lib/site-url"
@@ -139,6 +140,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
   const formattedAfter = after ? formatContent(after) : ""
   return (
     <div className="py-8">
+      <AutoAds publishedBlogPost />
       <div className="max-w-4xl mx-auto px-4">
         <Script
           id="article-schema"

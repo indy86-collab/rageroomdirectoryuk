@@ -5,6 +5,7 @@ import {
   ADSENSE_SCRIPT_SRC,
   MAX_MANUAL_ADS_PER_PAGE,
   isAdEligiblePath,
+  isAutoAdEligiblePath,
   isFillableManualAdSlot,
   isLiveAdsenseHost,
   isValidAdsenseAdSlot,
@@ -61,6 +62,23 @@ describe("isAdEligiblePath", () => {
     expect(isAdEligiblePath("/embed/rage-room-finder")).toBe(false)
     expect(isAdEligiblePath("/for-publishers")).toBe(false)
     expect(isAdEligiblePath("/for-venues/badge")).toBe(false)
+  })
+})
+
+describe("Auto ads coverage", () => {
+  it("allows guides and the six selected city pages through the site layout", () => {
+    for (const city of ["bristol", "cardiff", "leeds", "london", "manchester", "nottingham"]) {
+      expect(isAutoAdEligiblePath(`/city/${city}/?source=guide`)).toBe(true)
+    }
+    expect(isAutoAdEligiblePath("/guides/how-much-do-rage-rooms-cost-uk")).toBe(true)
+    expect(isAutoAdEligiblePath("/blog/unknown-post")).toBe(false)
+  })
+
+  it("keeps booking, search, game and unselected city routes out", () => {
+    for (const path of ["/city/glasgow", "/city/london/venues", "/listing/example", "/checkout/cancel",
+      "/search?q=london", "/shop", "/find", "/near-me", "/rage-reset", "/", "/guides", "/blog"]) {
+      expect(isAutoAdEligiblePath(path)).toBe(false)
+    }
   })
 })
 

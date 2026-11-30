@@ -89,10 +89,21 @@ const EXCLUDED_PREFIXES = [
 
 const CITY_AD_PILOT_PATHS = new Set(["/city/london", "/city/manchester"])
 
+const CITY_AUTO_AD_PATHS = new Set([
+  ...CITY_AD_PILOT_PATHS,
+  "/city/bristol",
+  "/city/cardiff",
+  "/city/leeds",
+  "/city/nottingham",
+])
+
+export function isAutoAdEligiblePath(pathname: string): boolean {
+  const path = pathname.split("?")[0].replace(/\/+$/, "")
+  return CITY_AUTO_AD_PATHS.has(path) || path.startsWith("/guides/")
+}
+
 /**
- * Manual ads are limited to editorial URLs and the two city pilot pages.
- * Keep the pilot URLs excluded from Auto ads in the AdSense dashboard so the
- * fixed placement is the only ad on each pilot page.
+ * Manual ads are limited to editorial URLs and the two original city pages.
  */
 export function isAdEligiblePath(pathname: string): boolean {
   if (!pathname) return false

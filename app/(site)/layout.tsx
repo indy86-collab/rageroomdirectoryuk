@@ -1,6 +1,7 @@
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
 import ExitIntentPrepPack from "@/components/ExitIntentPrepPack"
+import AutoAds from "@/components/AutoAds"
 
 export default function SiteLayout({
   children,
@@ -14,6 +15,7 @@ export default function SiteLayout({
         {children}
       </main>
       <Footer />
+      <AutoAds />
       <ExitIntentPrepPack />
     </div>
   )
