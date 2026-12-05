@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest"
-import { GETYOURGUIDE_CATALOGUE, eligibleRecommendations, curatedProductUrl, getYourGuideCampaign, cityBrowseOffer } from "./getyourguide-catalogue"
+import { describe, expect, it, vi } from "vitest"
+import { GETYOURGUIDE_CATALOGUE, eligibleRecommendations, curatedProductUrl, getYourGuideCampaign, cityBrowseOffer, getFeaturedRecommendation } from "./getyourguide-catalogue"
 import { commercialOffers } from "./commercial-offers"
 
 describe("verified GetYourGuide catalogue", () => {
@@ -59,8 +59,24 @@ describe("verified GetYourGuide catalogue", () => {
 })
 
 describe("GetYourGuide rollout switches", () => {
+  it("enables only the two featured placements without enabling curated recommendations elsewhere", () => {
+    try {
+      vi.stubEnv("NEXT_PUBLIC_GYG_FEATURED_OUTINGS_ENABLED", undefined)
+      expect(getFeaturedRecommendation("listing", "raging-bath")).toBeUndefined()
+
+      vi.stubEnv("NEXT_PUBLIC_GYG_FEATURED_OUTINGS_ENABLED", "true")
+      expect(getFeaturedRecommendation("listing", "raging-bath")?.productId).toBe("1315837")
+      expect(getFeaturedRecommendation("guide", "/guides/best-rage-rooms-sheffield")?.productId).toBe("977801")
+      expect(getFeaturedRecommendation("listing", "smash-it-huddersfield")).toBeUndefined()
+      expect(getFeaturedRecommendation("guide", "raging-bath")).toBeUndefined()
+      expect(eligibleRecommendations("Bath")).toEqual([])
+      expect(eligibleRecommendations("Sheffield")).toEqual([])
+    } finally {
+      vi.unstubAllEnvs()
+    }
+  })
+
   it("defaults to measurement first and independently permits rollback", async () => {
-    const { vi } = await import("vitest")
     vi.resetModules()
     vi.stubEnv("NEXT_PUBLIC_GYG_CURATED_ENABLED", "false")
     vi.stubEnv("NEXT_PUBLIC_GYG_ANALYZER_ENABLED", "true")

@@ -20,6 +20,14 @@ Both options are public Next.js build-time settings; changing them requires a ne
 
 No deployment or account setting has been changed by preparing this implementation.
 
+## Featured outings pilot — 3 December 2026
+
+Set `NEXT_PUBLIC_GYG_FEATURED_OUTINGS_ENABLED=true` on the next deployment to enable the Raging Bath listing and the Sheffield guide. The switch defaults to off and works independently of the curated rollout. Set it back to `false` and rebuild to restore the existing presentation. The global affiliate switch still applies.
+
+The featured campaigns are `rr2_listing_bath_general_victors-lair` (product `1315837`) and `rr2_guide_sheffield_general_strange-sheffield` (product `977801`). Both product pages were reviewed on 3 December. Recheck the listing and upcoming dates before rollout. Huddersfield’s local search surfaced independently sold experiences, including Stuck in the Riddle. Add a Huddersfield card once a suitable GetYourGuide product and its location are verified.
+
+The 3 November–2 December account baseline was 153 referred visitors, one pending booking, 0.65% conversion and £12.68 potential commission. For the two pilot pages, record GA4 page views, module views, offer views and clicks by source pathname. For direct venue booking clicks, count events on the Raging Bath listing and events on venue listings reached from the Sheffield guide during the same measured session. Record GetYourGuide referrals, bookings and confirmed commission by campaign. Keep city-browse campaigns separate from the featured products. Compare confirmed commission per 1,000 measured page views and direct venue booking clicks per measured page view. Review visibility and click-through after 30 days, then revisit bookings once the 31-day attribution window for that cohort has matured. The prior account baseline is context for the pilot and covers all affiliate placements.
+
 ## Editorial operation
 
 `lib/getyourguide-catalogue.ts` is the shared catalogue for normal and commercial modules. Each product records its ID, canonical destination, city, audience, timings, source URL and verification date. All six launch products were read on their public GetYourGuide product pages on 20 October 2026. Inventory was selected from the existing city picks and account activity evidence; no claim is made that these are bestsellers. FunnyBoyz admission details must be checked for the selected ticket; we restrict its editorial eligibility to adult groups and only after physical activity. Edinburgh’s terror tour is explicitly 18+.
@@ -41,7 +49,7 @@ No approved affiliate image assets were available at implementation. Complete te
 
 ## Weekly review
 
-Register event-scoped GA4 dimensions `campaign_id`, `product_id`, `recommendation_id`, `affiliate_placement`, `city`, `occasion` if needed for reports (avoid treating registration as retroactive). Use existing directory page/booking events to count eligible page views and direct venue booking clicks. Consent coverage means GA4 page views are a measured subset, not all traffic. Segment by route/city/placement and consented session, rather than dividing account-wide referrals by unrelated site page views.
+Register event-scoped GA4 dimensions `campaign_id`, `product_id`, `recommendation_id`, `affiliate_placement`, `city`, `occasion` and `source_path` if needed for reports (avoid treating registration as retroactive). Use GA4 page views and existing directory booking events to count eligible page views and direct venue booking clicks. Consent coverage means GA4 page views are a measured subset, not all traffic. Segment by route/city/placement and consented session, rather than dividing account-wide referrals by unrelated site page views.
 
 Record each week:
 

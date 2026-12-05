@@ -8,6 +8,8 @@ import { getGuideCityContent } from "@/lib/guide-city-content"
 import { getCityHeroImagePath } from "@/lib/city-images"
 import LocationHero from "@/components/LocationHero"
 import NearbyActivitiesAffiliate from "@/components/NearbyActivitiesAffiliate"
+import FeaturedOutingAffiliate from "@/components/FeaturedOutingAffiliate"
+import { getFeaturedRecommendation } from "@/lib/getyourguide-catalogue"
 import { cityToSlug } from "@/lib/location"
 import { formatListingPrice } from "@/lib/discovery"
 import type { Listing } from "@/types/listing"
@@ -96,6 +98,7 @@ export default async function CityGuidePage({
   updated = "4 August 2026",
   modified = "2026-08-04",
 }: CityGuidePageProps) {
+  const featuredOuting = getFeaturedRecommendation("guide", path)
   const { getListingsNearCity } = await import("@/lib/listings")
   const cityListings = await getListingsNearCity(city)
   const inCity = cityListings.inCity.filter(l => l.activities.includes("rage-room"))
@@ -270,9 +273,11 @@ export default async function CityGuidePage({
             </section>
           )}
 
-          <div className="mb-10">
+          {featuredOuting && <FeaturedOutingAffiliate product={featuredOuting} placement="guide" />}
+
+          {!featuredOuting && <div className="mb-10">
             <NearbyActivitiesAffiliate city={city} placement="guide" />
-          </div>
+          </div>}
 
           {inCity.length > 0 && (
             <>

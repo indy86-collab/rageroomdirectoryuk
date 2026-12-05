@@ -17,8 +17,8 @@ const groups: PlannerGroup[] = ["couple", "friends", "family", "team"]
 const timings: PlannerTiming[] = ["before", "after", "full-day"]
 const bestsellerSource = "https://partner.getyourguide.com/en-us/dashboard/analytics/bestseller-coverage"
 const bestsellerEvidence = (countryRank: number) => ({ source: bestsellerSource, checkedAt: "2026-10-20", country: "Britain", countryRank })
-const product = (data: Omit<CuratedRecommendation, "source" | "verifiedAt" | "status">): CuratedRecommendation => ({
-  ...data, source: data.canonicalUrl, verifiedAt: "2026-10-20", status: "active",
+const product = (data: Omit<CuratedRecommendation, "source" | "verifiedAt" | "status">, verifiedAt = "2026-10-20"): CuratedRecommendation => ({
+  ...data, source: data.canonicalUrl, verifiedAt, status: "active",
 })
 // Editorial selections verified on the product pages. No live stock, price or review claims.
 // Images must come from an approved affiliate source; text cards are the intentional fallback.
@@ -68,6 +68,44 @@ export const GETYOURGUIDE_CATALOGUE: CuratedRecommendation[] = [
     audience: "Football fans; check child ticket and access requirements", groups, timings, vibes: ["sightseeing", "relaxed"],
     description: "Combine a football fan’s visit to Anfield with a separate group activity. Allow time for travel and check the tour schedule." }),
 ]
+
+const featuredProducts = {
+  "raging-bath": product({
+    id: "victors-lair",
+    productId: "1315837",
+    canonicalUrl: "https://www.getyourguide.com/en-gb/bath-l517/victor-s-lair-escape-room-and-museum-entry-in-bath-t1315837/",
+    city: "Bath",
+    title: "Victor’s Lair Escape Room & Museum Entry",
+    location: "Mary Shelley’s House of Frankenstein, central Bath",
+    duration: "2 hours including museum time",
+    audience: "Under-16s need an adult aged 18 or over.",
+    description: "Give your group a puzzle to solve before or after your smash session. The escape room includes museum entry. Allow time to travel between Odd Down and central Bath.",
+    groups,
+    vibes: ["adrenaline"],
+    timings,
+  }, "2026-12-03"),
+  "/guides/best-rage-rooms-sheffield": product({
+    id: "strange-sheffield",
+    productId: "977801",
+    canonicalUrl: "https://www.getyourguide.com/sheffield-l95510/strange-sheffield-ghost-tours-city-centre-t977801/",
+    city: "Sheffield",
+    title: "Strange Sheffield Ghost Tours",
+    location: "Starts at Leah’s Yard, Sheffield city centre",
+    duration: "90-minute guided walk",
+    audience: "Ages 10 and over.",
+    description: "If you’re heading into central Sheffield after a smash session, finish the outing with local ghost stories. Allow time to travel from your venue to the meeting point.",
+    groups,
+    vibes: ["sightseeing"],
+    timings: ["after", "full-day"],
+  }, "2026-12-03"),
+}
+
+export function getFeaturedRecommendation(placement: "listing" | "guide", page: string) {
+  if (process.env.NEXT_PUBLIC_GYG_FEATURED_OUTINGS_ENABLED !== "true") return undefined
+  const featuredPage = placement === "listing" ? "raging-bath" : "/guides/best-rage-rooms-sheffield"
+  const recommendation = page === featuredPage ? featuredProducts[featuredPage] : undefined
+  return recommendation?.status === "active" ? recommendation : undefined
+}
 
 export function eligibleRecommendations(city: string, plan: ActivityPlan = {}, catalogue = GETYOURGUIDE_CATALOGUE) {
   return catalogue.filter(p => p.status === "active" && cityToSlug(p.city) === cityToSlug(city)

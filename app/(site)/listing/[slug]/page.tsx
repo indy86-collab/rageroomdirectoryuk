@@ -25,6 +25,8 @@ import FeaturedVenueBadge from "@/components/FeaturedVenueBadge"
 import ListingLeadCapture from "@/components/ListingLeadCapture"
 import TrackedBookingLink from "@/components/TrackedBookingLink"
 import NearbyActivitiesAffiliate from "@/components/NearbyActivitiesAffiliate"
+import FeaturedOutingAffiliate from "@/components/FeaturedOutingAffiliate"
+import { getFeaturedRecommendation } from "@/lib/getyourguide-catalogue"
 import TrackedClaimLink from "@/components/TrackedClaimLink"
 import TrackedPhoneLink from "@/components/TrackedPhoneLink"
 import TrackedWebsiteLink from "@/components/TrackedWebsiteLink"
@@ -246,6 +248,9 @@ export default async function ListingPage({ params }: ListingPageProps) {
   const listingUrl = buildListingUrl(listing.slug || listing.id)
   const venueSlug = listing.slug || listing.id
   const primaryBookingUrl = listing.bookingUrl || null
+  const featuredOuting = primaryBookingUrl && hasRageRoom && !isMobileService
+    ? getFeaturedRecommendation("listing", venueSlug)
+    : undefined
   const authorisedMedia = getAuthorisedMedia(listing)
   const displayImage = getListingDisplayImage(listing)
   const mediaSchema = buildListingMediaSchema(listing, listingUrl)
@@ -601,6 +606,8 @@ export default async function ListingPage({ params }: ListingPageProps) {
           </div>
         </div>
 
+        {featuredOuting && <FeaturedOutingAffiliate product={featuredOuting} placement="listing" listingSlug={venueSlug} />}
+
         <div className="mb-6 grid gap-4 sm:mb-8 lg:grid-cols-2">
           <section className="rounded-lg border border-zinc-800 bg-[#181818] p-4 sm:p-6" aria-labelledby="activities-available-heading">
             <h2 id="activities-available-heading" className="text-xl font-bold text-white">Activities Available</h2>
@@ -824,7 +831,7 @@ export default async function ListingPage({ params }: ListingPageProps) {
           </div>
         </div>
 
-        {hasRageRoom && !isMobileService && <div className="mb-6 sm:mb-8">
+        {hasRageRoom && !isMobileService && !featuredOuting && <div className="mb-6 sm:mb-8">
           <NearbyActivitiesAffiliate
             city={listing.city}
             placement="listing"
