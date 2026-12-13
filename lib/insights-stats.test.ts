@@ -340,13 +340,13 @@ describe("insights statistics against the current listings dataset", () => {
   it("recalculates headline counts independently from the repository dataset", () => {
     expect(stats.analysedListings).toBe(listings.length)
     expect(stats.verifiedListings).toBe(verified.length)
-    expect(stats.verifiedListings).toBe(128)
+    expect(stats.verifiedListings).toBe(129)
     expect(stats.rageRooms).toBe(48)
-    expect(stats.axeThrowing).toBe(65)
+    expect(stats.axeThrowing).toBe(66)
     expect(stats.paintSplatter).toBe(45)
     expect(stats.carSmash).toBe(3)
     expect(stats.mobileRageRooms).toBe(5)
-    expect(stats.citiesRepresented).toBe(77)
+    expect(stats.citiesRepresented).toBe(78)
     expect(stats.regionsRepresented).toBe(50)
     expect(stats.birthdayVenues).toBe(94)
     expect(stats.corporateVenues).toBe(92)
@@ -355,7 +355,7 @@ describe("insights statistics against the current listings dataset", () => {
     expect(stats.stagOrHenVenues).toBe(79)
     expect(stats.pricing.usable).toBe(priced.length)
     expect(stats.pricing.unavailable).toBe(verified.length - priced.length)
-    expect(stats.lastUpdated.startsWith("2026-11-27")).toBe(true)
+    expect(stats.lastUpdated.startsWith("2026-12-13")).toBe(true)
   })
 
   it("keeps unknown prices distinct from zero and does not average mixed units", () => {

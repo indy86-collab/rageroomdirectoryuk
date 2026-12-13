@@ -60,7 +60,7 @@ describe("discovery inventory", () => {
     )
     expect(matches.length).toBe(14)
 
-    expect(listings.filter((listing) => listing.activities.includes("axe-throwing"))).toHaveLength(65)
+    expect(listings.filter((listing) => listing.activities.includes("axe-throwing"))).toHaveLength(66)
   })
 
   it("exposes the expanded paint inventory and its strict smash-and-paint subset", () => {

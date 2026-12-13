@@ -4775,7 +4775,7 @@
     "name": "Splatter Central Sheffield",
     "description": "Independent Sheffield messy-paint studio with individual splatter stations, reusable protective equipment and a take-home canvas. Sessions include 40 minutes of paint time and a photobooth print.",
     "locationType": "fixed-venue",
-    "streetAddress": "Raccoon Studios, 4 Exchange Street",
+    "streetAddress": "6 Exchange Street",
     "city": "Sheffield",
     "region": "South Yorkshire",
     "postcode": "S1 2AX",
@@ -4784,14 +4784,14 @@
       "lng": -1.463996
     },
     "website": "https://splatter-central.sumupstore.com/",
-    "bookingUrl": "https://splatter-central.sumupstore.com/",
+    "bookingUrl": "https://www.sumupbookings.com/splatter-central",
     "phone": null,
     "price": 25,
     "priceCurrency": "GBP",
     "priceUnit": "per-person",
-    "priceNote": "Published standard one-hour session price.",
+    "priceNote": "Standard one-hour solo station from £25; duo station £45 per booking.",
     "ageMin": null,
-    "minimumAgeNote": "The operator says the experience is for every age but does not publish a numeric minimum.",
+    "minimumAgeNote": "Standard sessions are available for accompanied children; Thursday and Friday evening adult-only sessions have separate age rules.",
     "lastVerified": "2026-08-20",
     "sessionLengths": [
       60
@@ -4800,7 +4800,7 @@
     "sessionDurationNote": "The one-hour booking includes introduction, protective gear and 40 minutes at the splatter station.",
     "groupSizeMin": 1,
     "groupSizeMax": null,
-    "sourceUrl": "https://splatter-central.sumupstore.com/page/faqs",
+    "sourceUrl": "https://www.sumupbookings.com/splatter-central",
     "image": "/images/venues/splatter-central-sheffield.jpg",
     "verified": false,
     "googlePlaceId": null,
@@ -5793,7 +5793,7 @@
   {
     "id": "37517d6c-4984-51ae-badb-c08318d5dd69",
     "name": "Game of Throwing Newcastle at LVLS",
-    "description": "Axe throwing at LVLS on Princess Square in Newcastle. The operator lists this venue separately from its branch at The Gate.",
+    "description": "Axe throwing and 60-minute escape rooms at LVLS, 15–17 Princess Square. Princess Square games include Witchcraft & Wizardry and Goal! This listing is not for The Gate on Newgate Street.",
     "city": "Newcastle",
     "region": "Tyne and Wear",
     "postcode": "NE1 8ER",
@@ -5802,7 +5802,7 @@
       "lng": null
     },
     "website": "https://www.gameofthrowing.co.uk/game-of-throwing-newcastle",
-    "bookingUrl": "https://gotnewcastle.resova.co.uk/",
+    "bookingUrl": "https://lvlsnewcastle.resova.co.uk/",
     "phone": "07876 203975",
     "price": null,
     "priceNote": null,
@@ -5827,14 +5827,15 @@
       }
     ],
     "packages": null,
-    "sourceUrl": "https://www.gameofthrowing.co.uk/game-of-throwing-newcastle",
+    "sourceUrl": "https://www.lvls.co.uk/",
     "image": "/images/venues/game-of-throwing-newcastle-lvls.jpg",
     "verified": true,
     "googlePlaceId": null,
     "slug": "game-of-throwing-newcastle-lvls",
     "createdAt": "2026-10-20T12:00:00.000Z",
     "activities": [
-      "axe-throwing"
+      "axe-throwing",
+      "escape-room"
     ],
     "occasions": [
       "birthdays",
@@ -5856,7 +5857,7 @@
     "sessionDurationType": null,
     "sessionDurationNote": null,
     "groupSizeNote": null,
-    "streetAddress": "15 Princess Square",
+    "streetAddress": "15–17 Princess Square",
     "locationType": "fixed-venue"
   },
   {
@@ -8967,6 +8968,65 @@
         "height": 1600,
         "credit": "Asgard Axe Hall",
         "sourceUrl": "https://asgardaxehall.co.uk/wp-content/uploads/14.png",
+        "authorised": false
+      }
+    ]
+  },
+  {
+    "id": "b558fc63-b980-477b-ad90-c405e1ee7e57",
+    "name": "Enigma Rooms Doncaster",
+    "description": "Doncaster venue at 37 Hall Gate with four 60-minute escape rooms and indoor Viking Axe Throwing. Escape games are for 2–6 players; axe lanes hold 2–6 guests. Axe throwing is for ages 10 and over. An adult must play in each escape room that includes a guest under 16. The operator says these activities are not wheelchair accessible.",
+    "locationType": "fixed-venue",
+    "streetAddress": "37 Hall Gate",
+    "city": "Doncaster",
+    "region": "South Yorkshire",
+    "postcode": "DN1 3NR",
+    "location": {
+      "lat": null,
+      "lng": null
+    },
+    "website": "https://enigmarooms.co.uk/escape-rooms-doncaster/",
+    "bookingUrl": "https://enigma-doncaster.buzzshot.net/ff6abc87-4fcf-4818-b02f-0c1b91c2eaa5/",
+    "phone": "0333 366 1002",
+    "price": null,
+    "priceCurrency": null,
+    "priceUnit": null,
+    "ageMin": null,
+    "openingHours": null,
+    "lastVerified": "2026-12-13",
+    "sessionLengths": [
+      60
+    ],
+    "sessionDurationType": "activity-time",
+    "groupSizeMin": 2,
+    "groupSizeMax": 6,
+    "groupSizeNote": "2–6 per escape room or axe lane; larger axe groups can book additional lanes.",
+    "sourceUrl": "https://enigmarooms.co.uk/escape-rooms-doncaster/",
+    "image": "https://enigmarooms.co.uk/wp-content/uploads/2026/10/enigma-image-9923-web.webp",
+    "verified": true,
+    "googlePlaceId": null,
+    "slug": "enigma-rooms-doncaster",
+    "createdAt": "2026-12-13T09:00:00.000Z",
+    "activities": [
+      "escape-room",
+      "axe-throwing"
+    ],
+    "occasions": [],
+    "features": [
+      "corporate-groups"
+    ],
+    "onlineBooking": true,
+    "accessibility": false,
+    "media": [
+      {
+        "type": "image",
+        "url": "https://enigmarooms.co.uk/wp-content/uploads/2026/10/enigma-image-9923-web.webp",
+        "alt": "Guest throwing an axe at a projected target at Enigma Rooms Doncaster",
+        "caption": "Viking Axe Throwing at the Doncaster venue, from the operator’s website.",
+        "width": 1024,
+        "height": 687,
+        "credit": "Enigma Rooms Doncaster",
+        "sourceUrl": "https://enigmarooms.co.uk/wp-content/uploads/2026/10/enigma-image-9923-web.webp",
         "authorised": false
       }
     ]

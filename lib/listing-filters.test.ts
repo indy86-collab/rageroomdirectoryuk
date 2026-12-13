@@ -31,7 +31,7 @@ describe("listing discovery filters", () => {
   it("uses AND semantics for combined activities", () => {
     const axe = run({ activities: ["axe-throwing"] })
     const rageAndAxe = run({ activities: ["rage-room", "axe-throwing"] })
-    expect(axe).toHaveLength(65)
+    expect(axe).toHaveLength(66)
     expect(rageAndAxe).toHaveLength(14)
     expect(axe.some((listing) => listing.slug === "just-axing-swansea")).toBe(true)
     expect(rageAndAxe.some((listing) => listing.slug === "just-axing-swansea")).toBe(false)

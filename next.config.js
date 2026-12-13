@@ -116,6 +116,7 @@ const nextConfig = {
       { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
       { protocol: 'https', hostname: 'res.cloudinary.com', pathname: '/**' },
       { protocol: 'https', hostname: 'cdn.rageroomdirectory.co.uk', pathname: '/**' },
+      { protocol: 'https', hostname: 'enigmarooms.co.uk', pathname: '/wp-content/uploads/2026/10/enigma-image-9923-web.webp' },
       { protocol: 'https', hostname: '**.supabase.co', pathname: '/**' },
       { protocol: 'https', hostname: '**.supabase.in', pathname: '/**' },
     ],
