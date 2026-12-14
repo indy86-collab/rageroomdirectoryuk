@@ -3,7 +3,15 @@
 import { useEffect } from "react"
 import GetYourGuideAnalyzer from "./GetYourGuideAnalyzer"
 import { Analytics } from "@vercel/analytics/next"
-import { ANALYTICS_READY_EVENT } from "@/lib/consent"
+import type { BeforeSend } from "@vercel/analytics"
+import { ANALYTICS_READY_EVENT, isAnalyticsConsentGranted } from "@/lib/consent"
+
+const protectAnalyticsEvent: BeforeSend = (event) => {
+  if (!isAnalyticsConsentGranted()) return null
+  return event.type === "event"
+    ? { ...event, url: event.url.split(/[?#]/, 1)[0] }
+    : event
+}
 
 type ConsentControlledProvidersProps = {
   gaMeasurementId: string
@@ -72,5 +80,5 @@ export default function ConsentControlledProviders({
     window.dispatchEvent(new Event(ANALYTICS_READY_EVENT))
   }, [cloudflareToken, gaMeasurementId])
 
-  return <><Analytics /><GetYourGuideAnalyzer /></>
+  return <><Analytics beforeSend={protectAnalyticsEvent} /><GetYourGuideAnalyzer /></>
 }

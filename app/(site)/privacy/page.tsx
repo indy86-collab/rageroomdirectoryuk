@@ -157,7 +157,7 @@ export default function PrivacyPage() {
                   </tr>
                   <tr>
                     <th className="p-3 align-top text-white">Vercel Web Analytics</th>
-                    <td className="p-3">Measures page views and basic usage. Vercel states that this product does not use cookies and derives a daily-changing hash rather than storing an IP address.</td>
+                    <td className="p-3">Measures page views and, on venue pages, clicks to call, visit the operator website or open a booking link. The click details include only the public listing identifier and the type of link, not its destination. Vercel states that this product does not use cookies and derives a daily-changing hash rather than storing an IP address.</td>
                     <td className="p-3 align-top">Yes — opt-in on this site</td>
                   </tr>
                   <tr>
@@ -236,7 +236,7 @@ export default function PrivacyPage() {
             <p>We may share data with:</p>
             <ul className="list-disc list-inside space-y-2 ml-4">
               <li><strong>Vercel</strong> - Our hosting provider, which processes your IP address and request data</li>
-              <li><strong>Vercel Web Analytics</strong> - Optional page-view measurement after analytics opt-in</li>
+              <li><strong>Vercel Web Analytics</strong> - Optional page-view and venue contact-click measurement after analytics opt-in</li>
               <li><strong>Cloudflare</strong> - Hosting-edge security and delivery may process request metadata independently of the optional Cloudflare Web Analytics beacon; the Web Analytics beacon runs only after analytics opt-in</li>
               <li><strong>Stripe</strong> - Payment processing for paid digital products</li>
               <li><strong>Resend</strong> - Transactional email delivery for checklist and purchase access messages (and optional marketing audience updates only when you opt in)</li>

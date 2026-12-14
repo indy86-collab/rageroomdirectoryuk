@@ -1,3 +1,4 @@
+import { track as trackVercelEvent } from "@vercel/analytics"
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest"
 import {
   getDirectorySourcePath,
@@ -13,11 +14,14 @@ import {
   trackPurchase,
 } from "./analytics"
 
+vi.mock("@vercel/analytics", () => ({ track: vi.fn() }))
+
 describe("directory conversion analytics", () => {
   const gtag = vi.fn()
 
   beforeEach(() => {
     gtag.mockClear()
+    vi.mocked(trackVercelEvent).mockClear()
     const consent = JSON.stringify({
       version: 1,
       analytics: true,
@@ -76,6 +80,7 @@ describe("directory conversion analytics", () => {
     })
 
     expect(gtag).toHaveBeenCalledTimes(1)
+    expect(trackVercelEvent).not.toHaveBeenCalled()
     expect(gtag).toHaveBeenCalledWith("event", "booking_click", {
       venueSlug: "axed-and-enraged-london",
       venueCity: "London",
@@ -108,6 +113,35 @@ describe("directory conversion analytics", () => {
     ])
     expect(gtag.mock.calls.map((call) => call[1])).not.toContain("booking_click")
     expect(JSON.stringify(gtag.mock.calls)).not.toContain("phoneNumber")
+  })
+
+  it("mirrors only venue contact actions to Vercel with minimal properties", () => {
+    const common = {
+      venueSlug: "rage-x-treme-polegate",
+      venueCity: "Polegate",
+      pageType: "venue" as const,
+      sourcePath: "/listing/rage-x-treme-polegate?private=text#booking",
+      ctaPlacement: "venue_hero" as const,
+    }
+    trackDirectoryEvent("booking_click", common)
+    trackDirectoryEvent("website_click", common)
+    trackDirectoryEvent("phone_click", common)
+    trackDirectoryEvent("phone_click", { ...common, pageType: "city" })
+    trackDirectoryEvent("booking_click", { ...common, venueSlug: "name@example.com" })
+    expect(vi.mocked(trackVercelEvent).mock.calls).toEqual(
+      ["booking_link", "website", "call"].map(action => [
+        "listing_contact_click", { listing_slug: "rage-x-treme-polegate", action },
+      ])
+    )
+
+    vi.stubGlobal("window", { gtag, localStorage: { getItem: () => null } })
+    trackDirectoryEvent("booking_click", common)
+    vi.stubGlobal("window", {
+      gtag,
+      localStorage: { getItem: () => JSON.stringify({ version: 1, analytics: false, decidedAt: Date.now() }) },
+    })
+    trackDirectoryEvent("phone_click", common)
+    expect(trackVercelEvent).toHaveBeenCalledTimes(3)
   })
 
   it("tracks venue views with same-origin path only", () => {

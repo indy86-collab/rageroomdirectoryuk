@@ -1,5 +1,6 @@
 "use client"
 
+import { track as trackVercelEvent } from "@vercel/analytics"
 import { isAnalyticsConsentGranted } from "@/lib/consent"
 
 export type AnalyticsProduct = {
@@ -349,7 +350,28 @@ export function trackDirectoryEvent<EventName extends DirectoryEventName>(
   eventName: EventName,
   properties: DirectoryEventMap[EventName]
 ) {
-  trackEvent(eventName, cleanDirectoryProperties(eventName, properties))
+  const clean = cleanDirectoryProperties(eventName, properties)
+  trackEvent(eventName, clean)
+
+  // Mirror venue-detail contact intent to the same Vercel metric used on
+  // AutoWorkspace. Leave existing GA4 events and other placements unchanged.
+  const action =
+    eventName === "booking_click" ? "booking_link"
+    : eventName === "phone_click" ? "call"
+    : eventName === "website_click" ? "website"
+    : null
+  if (
+    action &&
+    clean.pageType === "venue" &&
+    typeof clean.venueSlug === "string" &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(clean.venueSlug) &&
+    isAnalyticsConsentGranted()
+  ) {
+    trackVercelEvent("listing_contact_click", {
+      listing_slug: clean.venueSlug,
+      action,
+    })
+  }
 }
 
 function cleanAuthorityProperties<EventName extends AuthorityEventName>(
