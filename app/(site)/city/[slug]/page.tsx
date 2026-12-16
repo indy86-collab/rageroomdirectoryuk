@@ -259,7 +259,17 @@ export default async function CityPage({ params }: CityPageProps) {
           {citySearchHeading(cityName, hasNearbyOnly)}
         </h1>
 
-        <p className="mb-5 text-zinc-300">{hasNearbyOnly ? `No rage room is listed in ${cityName} yet. These are the nearest verified venues.` : `Compare rage rooms in and around ${cityName}, including prices, age limits and booking links.`}</p>
+        {params.slug === "manchester" && !hasLocalRageRoom && hasRageRoom ? (
+          <p className="mb-5 text-zinc-300">
+            We don’t currently list a rage room in Manchester itself. For a smash session,{" "}
+            <Link href="/rage-room-prices/manchester" className="font-semibold text-orange-400 underline underline-offset-4 hover:text-orange-300">
+              compare rage room prices near Manchester
+            </Link>
+            {" "}and check whether the venue charges per person or per room. For axe throwing or paint splatter in Manchester, see the local venues below.
+          </p>
+        ) : (
+          <p className="mb-5 text-zinc-300">{hasNearbyOnly ? `No rage room is listed in ${cityName} yet. These are the nearest verified venues.` : `Compare rage rooms in and around ${cityName}, including prices, age limits and booking links.`}</p>
+        )}
         {/* Quick stats bar */}
         {!isEmpty && (
           <div className="bg-[#181818] rounded-lg border border-zinc-800 p-4 mb-6 flex flex-wrap gap-4 sm:gap-8">
