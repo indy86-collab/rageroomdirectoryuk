@@ -75,6 +75,8 @@ export default async function CityRageRoomPricesPage({ params }: PageProps) {
   }
 
   const cityName = slugToCity(params.city)
+  if (params.city === "manchester") return <ManchesterPriceComparison />
+
   const { getListingsNearCity } = await import("@/lib/listings")
   const { inCity, nearby, allForSchema } = await getListingsNearCity(cityName)
   const priced = allForSchema.filter(
@@ -262,6 +264,86 @@ export default async function CityRageRoomPricesPage({ params }: PageProps) {
           </Link>
         </div>
       </div>
+    </div>
+  )
+}
+
+// Activity-specific quotes checked against the operators on 20 December 2026.
+const MANCHESTER_SMASH_QUOTES = [
+  {
+    slug: "smash-it-huddersfield",
+    name: "White Wolf’s SMASH IT",
+    location: "Linthwaite, Huddersfield",
+    price: "£60 total for up to two people",
+    details: "Up to 30 minutes. No published four-person price verified.",
+    source: "https://whitewolfs.co.uk/smash-room",
+  },
+  {
+    slug: "anger-issues-rage-rooms-ltd-ellesmere-port",
+    name: "Anger Issues Rage Rooms",
+    location: "Ellesmere Port",
+    price: "£35 for one; £100 total for four (£25 each)",
+    details: "30 minutes of smash time. For four, £50 deposit and £50 due at the venue.",
+    source: "https://www.angerissuesragerooms.com/pricing",
+  },
+  {
+    slug: "hatchet-harrys-rage-room-liverpool",
+    name: "Hatchet Harry’s",
+    location: "Liverpool",
+    price: "£36 per person",
+    details: "60 minutes. Per-person rate, not a group package.",
+    source: "https://hatchetharrys.co.uk/liverpool/",
+  },
+]
+
+function ManchesterPriceComparison() {
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+      <Breadcrumbs items={[
+        { label: "Home", href: "/" },
+        { label: "UK Prices", href: "/rage-room-prices-uk" },
+        { label: "Manchester" },
+      ]} />
+      <h1 className="mb-3 text-3xl font-bold text-white sm:text-4xl">
+        Rage Room Prices in Manchester
+      </h1>
+      <p className="mb-6 max-w-3xl text-zinc-300">
+        We don’t currently list a dedicated rage room in Manchester itself.
+        These smash rooms are outside the city. Compare the group size and
+        price unit before booking.
+      </p>
+      <section className="mb-8" aria-labelledby="nearby-smash-rooms">
+        <h2 id="nearby-smash-rooms" className="mb-4 text-2xl font-bold text-white">
+          Nearby rage rooms outside Manchester
+        </h2>
+        <ul className="grid gap-4 md:grid-cols-3">
+          {MANCHESTER_SMASH_QUOTES.map((quote) => (
+            <li key={quote.slug} className="rounded-lg border border-zinc-800 bg-[#181818] p-4">
+              <Link href={`/listing/${quote.slug}`} className="font-semibold text-orange-400">
+                {quote.name}
+              </Link>
+              <p className="mb-2 text-sm text-zinc-400">{quote.location}</p>
+              <p className="font-semibold text-white">{quote.price}</p>
+              <p className="mb-3 text-sm text-zinc-300">{quote.details}</p>
+              <a href={quote.source} className="text-sm text-orange-400 underline">Check operator pricing</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="mb-6" aria-labelledby="manchester-alternatives">
+        <h2 id="manchester-alternatives" className="mb-2 text-xl font-bold text-white">
+          Manchester alternatives: axe throwing and paint splatter
+        </h2>
+        <p className="mb-3 text-zinc-300">
+          These are different activities, so their prices aren’t included in the rage-room comparison.
+        </p>
+        <Link href="/city/manchester" className="font-semibold text-orange-400">
+          Browse Manchester venues →
+        </Link>
+      </section>
+      <Link href="/rage-room-prices-uk" className="text-sm text-zinc-300 underline">
+        Full UK prices hub
+      </Link>
     </div>
   )
 }
