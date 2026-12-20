@@ -78,7 +78,7 @@
   {
     "id": "d0056264-14dd-4ad8-87e5-742c3038070c",
     "name": "All The Rage",
-    "description": "Birmingham rage-room and paint-splatter venue at The Mill Walk. The private rage room accepts up to four people and offers optional video recording and bring-your-own smashables.",
+    "description": "Rage-room and paint-splatter venue at The Mill Walk in Northfield, Birmingham. Geometry Smash is one of its named rage rooms. Check session capacity and group arrangements with the venue before booking.",
     "city": "Birmingham",
     "region": "West Midlands",
     "postcode": "B31 4HL",
@@ -145,7 +145,7 @@
     "reviewCount": null,
     "priceCurrency": null,
     "priceUnit": null,
-    "minimumAgeNote": "Minimum age 10; under-18s must be accompanied by an adult.",
+    "minimumAgeNote": "For under-18s, a parent or guardian must stay at the venue throughout the activity and sign their waiver. Groups should confirm the minimum age directly before booking.",
     "sessionDurationType": "total-booking",
     "sessionDurationNote": "30 minutes total: 10-minute briefing/PPE, 15-minute smash and 5-minute decompression.",
     "groupSizeNote": null,
