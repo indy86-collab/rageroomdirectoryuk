@@ -28,6 +28,47 @@ import { getCityHeroImagePath } from "@/lib/city-images"
 import LocationHero from "@/components/LocationHero"
 import { getAuthorisedListingImage } from "@/lib/listing-quality"
 
+const nearbySmashGuides = {
+  manchester: {
+    description: "Compare rage rooms near Manchester, with published prices and booking details. See Manchester axe throwing and paint splatter separately.",
+    link: "/rage-room-prices/manchester",
+    label: "Compare rage room prices near Manchester",
+    alternatives: "axe throwing or paint splatter",
+  },
+  leeds: {
+    description: "Find a smash room near Leeds in Linthwaite, Huddersfield, or browse axe throwing in Leeds itself. Check published prices and how to book.",
+    link: "/listing/smash-it-huddersfield",
+    label: "See SMASH IT in Linthwaite, Huddersfield",
+    nearbySlug: "smash-it-huddersfield",
+    alternatives: "axe throwing",
+  },
+  nottingham: {
+    description: "Compare rage rooms near Nottingham, including Hatchet Harry’s in Derby. Find axe throwing and paint splatter in Nottingham separately.",
+    link: "/listing/hatchet-harrys-rage-room-derby",
+    label: "See Hatchet Harry’s rage room in Derby",
+    nearbySlug: "hatchet-harrys-rage-room-derby",
+    alternatives: "axe throwing or paint splatter",
+  },
+} satisfies Record<string, {
+  description: string
+  link: string
+  label: string
+  nearbySlug?: string
+  alternatives: string
+}>
+
+function getNearbySmashGuide(slug: string, inCity: ListingWithActivities[], nearby: ListingWithActivities[]) {
+  if (!Object.prototype.hasOwnProperty.call(nearbySmashGuides, slug)) return null
+  if (inCity.some((listing) => listing.activities.includes("rage-room"))) return null
+  const nearbyRooms = nearby.filter((listing) => listing.activities.includes("rage-room"))
+  if (!nearbyRooms.length) return null
+  const guide = nearbySmashGuides[slug as keyof typeof nearbySmashGuides]
+  if ("nearbySlug" in guide && !nearbyRooms.some((listing) => listing.slug === guide.nearbySlug)) return null
+  return guide
+}
+
+type ListingWithActivities = { slug: string | null; activities: readonly string[] }
+
 interface CityPageProps {
   params: { slug: string }
 }
@@ -75,43 +116,46 @@ export async function generateMetadata({
     ? Math.min(...pricedListings.map((l) => l.price))
     : null
 
-  const heading = citySearchHeading(cityName, hasNearbyOnly)
-  const title = citySearchTitle(cityName, { hasNearbyOnly, isEmpty, inCityCount, nearbyCount })
+  const nearbySmashGuide = getNearbySmashGuide(params.slug, inCity, nearby)
+  const heading = citySearchHeading(cityName, hasNearbyOnly || Boolean(nearbySmashGuide))
+  const title = nearbySmashGuide
+    ? `${heading}: Prices & Booking`
+    : citySearchTitle(cityName, { hasNearbyOnly, isEmpty, inCityCount, nearbyCount })
 
   const ogImage = buildOgImageUrl({
     title: heading,
-    subtitle: isEmpty
+    subtitle: nearbySmashGuide ? "Nearby smash rooms and local alternatives" : isEmpty
       ? "Browse verified UK venues nearby"
       : hasNearbyOnly
         ? `${nearbyCount} nearby ${nearbyCount === 1 ? "venue" : "venues"} · Compare prices & book`
         : `${inCityCount} in-city${nearbyCount > 0 ? ` + ${nearbyCount} nearby` : ""} · Compare prices & book`,
     badge: "City",
-    ...(minPrice ? { price: `From £${minPrice.toFixed(0)}` } : {}),
+    ...(!nearbySmashGuide && minPrice ? { price: `From £${minPrice.toFixed(0)}` } : {}),
   })
 
   return {
     title,
-    description: hasNearbyOnly
+    description: nearbySmashGuide?.description ?? (hasNearbyOnly
       ? `Compare rage rooms near ${cityName}. ${nearbyCount} verified ${nearbyCount === 1 ? "venue" : "venues"}, with published prices and booking links.`
       : isEmpty
         ? `No verified rage room in ${cityName} yet. Browse nearby UK venues or suggest a missing one.`
-        : `Compare rage rooms in ${cityName}. ${inCityCount} verified ${inCityCount === 1 ? "venue" : "venues"}${nearbyCount > 0 ? ` and ${nearbyCount} nearby` : ""}, with prices, age limits and booking links.`,
+        : `Compare rage rooms in ${cityName}. ${inCityCount} verified ${inCityCount === 1 ? "venue" : "venues"}${nearbyCount > 0 ? ` and ${nearbyCount} nearby` : ""}, with prices, age limits and booking links.`),
     alternates: { canonical: `/city/${cityToSlug(cityName)}` },
     ...(!isIndexable ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: `${heading} | RageRoom Directory`,
-      description: hasNearbyOnly
+      description: nearbySmashGuide?.description ?? (hasNearbyOnly
         ? `Browse ${nearbyCount} verified rage rooms near ${cityName}. Compare prices and book with the venue.`
-        : `Browse verified rage rooms in ${cityName}${nearbyCount > 0 ? ` and ${nearbyCount} nearby` : ""}. Compare prices and book with the venue.`,
+        : `Browse verified rage rooms in ${cityName}${nearbyCount > 0 ? ` and ${nearbyCount} nearby` : ""}. Compare prices and book with the venue.`),
       type: "website",
       images: [{ url: ogImage, width: 1200, height: 630, alt: heading }],
     },
     twitter: {
       card: "summary_large_image",
       title: heading,
-      description: hasNearbyOnly
+      description: nearbySmashGuide?.description ?? (hasNearbyOnly
         ? `${nearbyCount} verified venues near ${cityName}. Compare activities and prices.`
-        : `${primaryCount} verified ${primaryCount === 1 ? "venue" : "venues"} in ${cityName}${nearbyCount > 0 ? ` plus ${nearbyCount} nearby` : ""}.`,
+        : `${primaryCount} verified ${primaryCount === 1 ? "venue" : "venues"} in ${cityName}${nearbyCount > 0 ? ` plus ${nearbyCount} nearby` : ""}.`),
       images: [ogImage],
     },
   }
@@ -141,16 +185,17 @@ export default async function CityPage({ params }: CityPageProps) {
   const hasRageRoom = listings.some((listing) => listing.activities.includes("rage-room"))
   const hasLocalRageRoom = inCity.some((listing) => listing.activities.includes("rage-room"))
 
+  const nearbySmashGuide = getNearbySmashGuide(params.slug, inCity, nearby)
   const cityUrl = absoluteUrl(`/city/${cityToSlug(cityName)}`)
 
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "@id": `${cityUrl}#itemlist`,
-    name: citySearchHeading(cityName, hasNearbyOnly),
-    description: hasNearbyOnly
+    name: nearbySmashGuide ? `Activities in and around ${cityName}` : citySearchHeading(cityName, hasNearbyOnly),
+    description: nearbySmashGuide?.description ?? (hasNearbyOnly
       ? `Rage rooms near ${cityName}, with published prices and booking links`
-      : `Rage rooms in ${cityName}, with published prices and booking links`,
+      : `Rage rooms in ${cityName}, with published prices and booking links`),
     numberOfItems: listings.length,
     itemListOrder: "https://schema.org/ItemListOrderDescending",
     itemListElement: listings.map((listing, index) => {
@@ -207,7 +252,7 @@ export default async function CityPage({ params }: CityPageProps) {
   // Unlocks richer SERP price badging and gives LLMs an at-a-glance price
   // range for the market, which is one of the most commonly asked questions.
   const aggregateOfferSchema =
-    minPrice !== null && maxPrice !== null
+    !nearbySmashGuide && minPrice !== null && maxPrice !== null
       ? {
           "@context": "https://schema.org",
           "@type": "AggregateOffer",
@@ -256,16 +301,16 @@ export default async function CityPage({ params }: CityPageProps) {
         )}
 
         <h1 className="text-3xl sm:text-4xl font-bold mb-3 sm:mb-4 text-white">
-          {citySearchHeading(cityName, hasNearbyOnly)}
+          {citySearchHeading(cityName, hasNearbyOnly || Boolean(nearbySmashGuide))}
         </h1>
 
-        {params.slug === "manchester" && !hasLocalRageRoom && hasRageRoom ? (
-          <p className="mb-5 text-zinc-300">
-            We don’t currently list a rage room in Manchester itself. For a smash session,{" "}
-            <Link href="/rage-room-prices/manchester" className="font-semibold text-orange-400 underline underline-offset-4 hover:text-orange-300">
-              compare rage room prices near Manchester
+        {nearbySmashGuide ? (
+          <p className="mb-5 max-w-3xl text-zinc-300">
+            We don’t currently list a smash room in {cityName} itself.{" "}
+            <Link href={nearbySmashGuide.link} className="font-semibold text-orange-400 underline underline-offset-4 hover:text-orange-300">
+              {nearbySmashGuide.label}
             </Link>
-            {" "}and check whether the venue charges per person or per room. For axe throwing or paint splatter in Manchester, see the local venues below.
+            {". For "}{nearbySmashGuide.alternatives} in {cityName}, see the local venues below.
           </p>
         ) : (
           <p className="mb-5 text-zinc-300">{hasNearbyOnly ? `No rage room is listed in ${cityName} yet. These are the nearest verified venues.` : `Compare rage rooms in and around ${cityName}, including prices, age limits and booking links.`}</p>
@@ -289,13 +334,13 @@ export default async function CityPage({ params }: CityPageProps) {
                 <p className="text-white text-xl font-bold">{nearby.length}</p>
               </div>
             )}
-            {minPrice !== null && (
+            {!nearbySmashGuide && minPrice !== null && (
               <div>
                 <p className="text-zinc-400 text-xs uppercase tracking-wider">Starting From</p>
                 <p className="text-orange-500 text-xl font-bold">£{minPrice.toFixed(0)}</p>
               </div>
             )}
-            {maxPrice !== null && minPrice !== maxPrice && (
+            {!nearbySmashGuide && maxPrice !== null && minPrice !== maxPrice && (
               <div>
                 <p className="text-zinc-400 text-xs uppercase tracking-wider">Up To</p>
                 <p className="text-orange-500 text-xl font-bold">£{maxPrice.toFixed(0)}</p>
@@ -310,9 +355,9 @@ export default async function CityPage({ params }: CityPageProps) {
 
         {!isEmpty && (
           <CityPriceComparison
-            listings={hasNearbyOnly ? nearby : inCity}
+            listings={nearbySmashGuide || hasNearbyOnly ? nearby : inCity}
             cityName={cityName}
-            nearbyOnly={hasNearbyOnly}
+            nearbyOnly={Boolean(nearbySmashGuide) || hasNearbyOnly}
             locationSlug={params.slug}
           />
         )}
